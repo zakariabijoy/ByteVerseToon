@@ -7,15 +7,16 @@
   "sourceDurationSeconds": 105.52,
   "frames": 3166,
   "reviewVersion": 1,
-  "status": "ready_for_user_review",
-  "creativeApproval": "pending_current_preview",
+  "status": "user_approved_for_final_delivery",
+  "creativeApproval": "approved_by_publish_request_2026-11-22",
   "fullListeningReview": "pending",
-  "publication": "not_requested",
+  "publication": "explicitly_authorized_2026-11-22",
   "sourceOnly": "Media and recordings remain local",
   "notes": [
     "ASR independently sampled, then approved reference text aligned using local cross-attention. ASR alone is not a listening approval.",
     "Mother uses the intact new four-pose art with continuous deformation. Uncalibrated face overlays were removed after visual QA; this is not verified lip synchronization.",
     "Studio image-wrapper issue worked around using native background drawing. Bundled review uses the equivalent original image layout."
   ],
-  "technicalVerification": "verification.json"
+  "technicalVerification": "verification.json",
+  "finalDelivery": "1080x1920_30fps_3166frames"
 }
