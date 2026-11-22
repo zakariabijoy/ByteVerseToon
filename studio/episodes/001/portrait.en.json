@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "episode": "001",
+  "revision": "sample-v1",
+  "format": "portrait",
+  "language": "en",
+  "timing": "draft",
+  "captionMode": "sidecar",
+  "title": "Find 23 in Three Checks",
+  "description": "See how comparing the middle of a sorted list eliminates candidates in binary search.",
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "Find 23",
+      "detail": "Start at 18.",
+      "narration": "Find 23. Start at 18.",
+      "durationInFrames": 90,
+      "captions": [
+        {
+          "startFrame": 0,
+          "endFrame": 90,
+          "text": "Find 23. Start at 18."
+        }
+      ],
+      "visual": {
+        "kind": "binary-search",
+        "values": [
+          3,
+          7,
+          11,
+          18,
+          23,
+          31,
+          42
+        ],
+        "first": 0,
+        "last": 6,
+        "probe": 3,
+        "found": false
+      }
+    },
+    {
+      "id": "right",
+      "title": "Too small?",
+      "detail": "Keep the higher numbers.",
+      "narration": "Eighteen is low. Check 31.",
+      "durationInFrames": 105,
+      "captions": [
+        {
+          "startFrame": 0,
+          "endFrame": 105,
+          "text": "Eighteen is low. Check 31."
+        }
+      ],
+      "visual": {
+        "kind": "binary-search",
+        "values": [
+          3,
+          7,
+          11,
+          18,
+          23,
+          31,
+          42
+        ],
+        "first": 4,
+        "last": 6,
+        "probe": 5,
+        "found": false
+      }
+    },
+    {
+      "id": "answer",
+      "title": "Too large?",
+      "detail": "23 is the only one left.",
+      "narration": "Thirty-one is high. That leaves 23.",
+      "durationInFrames": 105,
+      "captions": [
+        {
+          "startFrame": 0,
+          "endFrame": 105,
+          "text": "Thirty-one is high. That leaves 23."
+        }
+      ],
+      "visual": {
+        "kind": "binary-search",
+        "values": [
+          3,
+          7,
+          11,
+          18,
+          23,
+          31,
+          42
+        ],
+        "first": 4,
+        "last": 4,
+        "probe": 4,
+        "found": true
+      }
+    },
+    {
+      "id": "payoff",
+      "title": "Three checks",
+      "detail": "Sorted order does the work.",
+      "narration": "Sorted order lets us cut the search in half.",
+      "durationInFrames": 100,
+      "captions": [
+        {
+          "startFrame": 0,
+          "endFrame": 100,
+          "text": "Sorted order lets us cut the search in half."
+        }
+      ],
+      "visual": {
+        "kind": "binary-search",
+        "values": [
+          3,
+          7,
+          11,
+          18,
+          23,
+          31,
+          42
+        ],
+        "first": 4,
+        "last": 4,
+        "probe": 4,
+        "found": true
+      }
+    }
+  ]
+}

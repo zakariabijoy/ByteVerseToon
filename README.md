@@ -1,5 +1,9 @@
 # ByteVerseToon: shared skills and workflow
 
+The [Hybrid AI Content Creation Studio](studio/README.md) adds a Windows-first
+production CLI, modular agent skills and a runnable Episode 001 explainer in
+both aspect ratios using the existing Remotion + Three.js template.
+
 GitHub is the central history for authored workflow files. Each Windows PC has
 its own checkout, media workspace, tools and credentials. Work on one PC at a
 time: pull before editing, commit and push when finished, then pull on the other.

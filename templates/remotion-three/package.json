@@ -8,7 +8,9 @@
   },
   "scripts": {
     "studio": "remotion studio src/index.tsx --no-open",
+    "studio:hybrid": "remotion studio studio/index.tsx --no-open",
     "check": "tsc --noEmit",
+    "check:studio": "tsc --project studio/tsconfig.json",
     "render": "remotion render src/index.tsx GlassProp out/video.mp4 --codec=h264"
   },
   "dependencies": {
