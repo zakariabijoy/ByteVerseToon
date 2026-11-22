@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "episode": "001",
+  "revision": "sample-v1",
+  "format": "landscape",
+  "language": "en",
+  "timing": "draft",
+  "captionMode": "sidecar",
+  "title": "How Binary Search Finds 23",
+  "description": "See how comparing the middle of a sorted list eliminates candidates in binary search.",
+  "scenes": [
+    {
+      "id": "middle",
+      "title": "Why check the middle?",
+      "detail": "Find 23 in a sorted list.",
+      "narration": "Find 23 in this sorted list. Start in the middle, at 18.",
+      "durationInFrames": 150,
+      "captions": [
+        {
+          "startFrame": 0,
+          "endFrame": 75,
+          "text": "Find 23 in this sorted list."
+        },
+        {
+          "startFrame": 75,
+          "endFrame": 150,
+          "text": "Start in the middle, at 18."
+        }
+      ],
+      "visual": {
+        "kind": "binary-search",
+        "values": [
+          3,
+          7,
+          11,
+          18,
+          23,
+          31,
+          42
+        ],
+        "first": 0,
+        "last": 6,
+        "probe": 3,
+        "found": false
+      }
+    },
+    {
+      "id": "higher",
+      "title": "Look to the right",
+      "detail": "18 < 23",
+      "narration": "Eighteen is too small, so cross off the left half. The middle of what remains is 31.",
+      "durationInFrames": 180,
+      "captions": [
+        {
+          "startFrame": 0,
+          "endFrame": 90,
+          "text": "Eighteen is too small, so cross off the left half."
+        },
+        {
+          "startFrame": 90,
+          "endFrame": 180,
+          "text": "The middle of what remains is 31."
+        }
+      ],
+      "visual": {
+        "kind": "binary-search",
+        "values": [
+          3,
+          7,
+          11,
+          18,
+          23,
+          31,
+          42
+        ],
+        "first": 4,
+        "last": 6,
+        "probe": 5,
+        "found": false
+      }
+    },
+    {
+      "id": "lower",
+      "title": "Now look to the left",
+      "detail": "31 > 23",
+      "narration": "Thirty-one is too large. That leaves 23.",
+      "durationInFrames": 150,
+      "captions": [
+        {
+          "startFrame": 0,
+          "endFrame": 75,
+          "text": "Thirty-one is too large."
+        },
+        {
+          "startFrame": 75,
+          "endFrame": 150,
+          "text": "That leaves 23."
+        }
+      ],
+      "visual": {
+        "kind": "binary-search",
+        "values": [
+          3,
+          7,
+          11,
+          18,
+          23,
+          31,
+          42
+        ],
+        "first": 4,
+        "last": 4,
+        "probe": 4,
+        "found": true
+      }
+    },
+    {
+      "id": "payoff",
+      "title": "Three checks",
+      "detail": "The order lets us rule out half at a time.",
+      "narration": "We found 23 in three checks. Binary search works because the list is sorted.",
+      "durationInFrames": 180,
+      "captions": [
+        {
+          "startFrame": 0,
+          "endFrame": 90,
+          "text": "We found 23 in three checks."
+        },
+        {
+          "startFrame": 90,
+          "endFrame": 180,
+          "text": "Binary search works because the list is sorted."
+        }
+      ],
+      "visual": {
+        "kind": "binary-search",
+        "values": [
+          3,
+          7,
+          11,
+          18,
+          23,
+          31,
+          42
+        ],
+        "first": 4,
+        "last": 4,
+        "probe": 4,
+        "found": true
+      }
+    }
+  ]
+}
