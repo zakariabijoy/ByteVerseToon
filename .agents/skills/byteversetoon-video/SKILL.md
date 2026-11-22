@@ -53,6 +53,10 @@ For the requested reference-style mode, use meaningful phone interactions, progr
 
 For technology explainers, regular videos, Reels and Shorts, read [approved-navy-explainer.md](approved-navy-explainer.md). The latest user-approved battery revision 03 is the style baseline: navy illustrated depth, crisp white/cyan/lime type, deliberate text-to-device spacing and narration-driven causal animations. Reuse the style for new topics; author new mechanisms and independently compose 16:9 or 9:16 as requested. This scoped tech direction takes precedence over older tech style examples when the brief does not select another look. Keep storytelling series, cartoon/actual 3D alternatives and voice defaults available. Preserve supplied narration over generation defaults. The shared authored reference contains no recordings or rendered media.
 
+## Earlier technology references (synced 2026-11-23)
+
+For the user's earlier five-style inspiration and GPS phone-to-space reference, read [earlier-tech-references.md](earlier-tech-references.md). It records the original links, subsequent user corrections and which later approvals supersede the early direction. These are recovered conversation preferences, not newly verified full-video analyses; retain the current brief and preview approval requirement.
+
 ## Causal explainer reference (2026-11-22)
 
 For future technology explainers, read [causal-explainer-reference.md](causal-explainer-reference.md). The user selected the Facebook GTA-budget explainer as an additional reference for clear type hierarchy, one visual focus, progressive comparisons and causal state animation. Apply those principles using ByteVerseToon's identity and the current brief; preserve bright paper/dot Shorts when selected. This reference does not replace approved style, supplied narration or preview approval. Its evidence is visual sampling and a brief map-loading playback, not a complete viewing/listening review; do not reuse its financial claims without independent verification.
