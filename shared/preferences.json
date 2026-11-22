@@ -288,5 +288,22 @@
     }
   },
   "previewBeforeFinalRender": true,
-  "batchPreviewRule": "Show animated previews of every episode with actual narration and caption timing; wait for explicit approval of the current versions before final delivery rendering. Background still approval is insufficient."
+  "batchPreviewRule": "Show animated previews of every episode with actual narration and caption timing; wait for explicit approval of the current versions before final delivery rendering. Background still approval is insufficient.",
+  "futureTechReference20261122": {
+    "url": "https://www.facebook.com/reel/1690020309347455",
+    "addedOn": "2026-11-22",
+    "syncedOn": "2026-11-23",
+    "scope": "Future technology explainers; additive to approved ByteVerseToon style",
+    "guide": ".agents/skills/byteversetoon-video/causal-explainer-reference.md",
+    "direction": [
+      "Large clear keywords and numbers with concise context",
+      "One main visual idea per beat",
+      "Progressive cause-and-effect animations with visible state changes",
+      "Clear spacing between devices, labels and captions",
+      "Purposeful movement and concise captions"
+    ],
+    "adaptation": "Use ByteVerseToon identity and requested bright backgrounds; keep current brief, supplied narration and preview approval",
+    "inspectionLimit": "Opening and later scenes visually sampled, brief map-loading playback observed; no complete viewing or listening review",
+    "changesExistingPublications": false
+  }
 }
