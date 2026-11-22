@@ -305,5 +305,23 @@
     "adaptation": "Use ByteVerseToon identity and requested bright backgrounds; keep current brief, supplied narration and preview approval",
     "inspectionLimit": "Opening and later scenes visually sampled, brief map-loading playback observed; no complete viewing or listening review",
     "changesExistingPublications": false
+  },
+  "earlierTechReferences20261123": {
+    "guide": ".agents/skills/byteversetoon-video/earlier-tech-references.md",
+    "syncedOn": "2026-11-23",
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=aiHQGBRo3tg&t=17s",
+        "role": "Earlier five-style inspiration; user selected appropriate parts from all five",
+        "precedence": "Early result later rejected; newer approved battery style and current brief take precedence"
+      },
+      {
+        "url": "https://www.youtube.com/shorts/zsh8aoGtOr0",
+        "role": "GPS revision reference; subsequent user requirements include clean phone/app/map animation, bold hook and smooth phone-to-Earth/satellite camera movement"
+      }
+    ],
+    "inspectionLimit": "Recovered links and user feedback from conversation; no new full viewing or listening review during sync",
+    "previewBeforeFinalRender": true,
+    "changesExistingPublications": false
   }
 }
