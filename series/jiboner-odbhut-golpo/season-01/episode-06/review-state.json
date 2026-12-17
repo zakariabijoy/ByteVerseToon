@@ -7,10 +7,10 @@
   "sourceDurationSeconds": 105.52,
   "frames": 3166,
   "reviewVersion": 1,
-  "status": "user_approved_for_final_delivery",
+  "status": "published",
   "creativeApproval": "approved_by_publish_request_2026-11-22",
   "fullListeningReview": "pending",
-  "publication": "explicitly_authorized_2026-11-22",
+  "publication": "published_youtube_facebook_instagram_2026-11-22",
   "sourceOnly": "Media and recordings remain local",
   "notes": [
     "ASR independently sampled, then approved reference text aligned using local cross-attention. ASR alone is not a listening approval.",
@@ -18,5 +18,6 @@
     "Studio image-wrapper issue worked around using native background drawing. Bundled review uses the equivalent original image layout."
   ],
   "technicalVerification": "verification.json",
-  "finalDelivery": "1080x1920_30fps_3166frames"
+  "finalDelivery": "1080x1920_30fps_3166frames",
+  "publicationRecord": "publication.json"
 }

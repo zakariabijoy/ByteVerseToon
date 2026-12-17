@@ -29,7 +29,7 @@
   "animation": "phone_call_revision_preview_ready",
   "videoApproval": "approved",
   "finalDeliveryRender": "authorized_after_current_preview_approval",
-  "publication": "authorized_youtube_facebook_instagram_after_github_sync",
+  "publication": "published_youtube_facebook_instagram_2026-11-19",
   "gitPush": "explicitly_authorized_2026-11-19",
   "technicalChecks": {
     "typescript": "passed",
@@ -123,5 +123,6 @@
     "nativeMotion": "Full 26.133-second revised call excerpt reached ended=true, muted=false, error=null in native browser player. Playback verification, not full subjective listening approval."
   },
   "approvalDate": "2026-11-19",
-  "approvalMessage": "perfect. update skill and synced with github. after that publish youtube, facebook, instagram"
+  "approvalMessage": "perfect. update skill and synced with github. after that publish youtube, facebook, instagram",
+  "publicationRecord": "publication.json"
 }

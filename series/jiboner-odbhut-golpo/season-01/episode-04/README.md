@@ -35,3 +35,5 @@ Current preview: review-v4, local exports/review-v4-refined/preview-safe.mp4. Fu
 On 2026-11-17 the user accepted the current review with “ok continue”. Delivery is local exports/final-v4/Episode_04_Final.mp4, byte-identical to the approved verified master, with cover, SRT, upload text and checksums. No re-encoding was necessary. Agent full listening remains pending; publication and cleanup were not requested.
 
 Publication update: user requested YouTube, Facebook and Instagram scheduling for 2026-11-17 at 20:00 Asia/Dhaka. All three native schedules were confirmed. See publication.json. Scheduled is not yet published. No cleanup performed.
+
+Status update (2026-12-18): the scheduled posts went live on 2026-11-17 at 20:00 Asia/Dhaka. YouTube, Facebook and Instagram were verified public in a read-only platform check. See publication.json.

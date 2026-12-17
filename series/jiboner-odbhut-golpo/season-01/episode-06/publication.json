@@ -1,0 +1,30 @@
+{
+  "episode": 6,
+  "title": "মায়ের তিনটা মিসড কল | জীবনের অদ্ভুত গল্প • পর্ব ০৬",
+  "status": "published",
+  "timezone": "Asia/Dhaka",
+  "youtube": {
+    "status": "published",
+    "account": "ByteVerseToon",
+    "id": "pbJiR9BxCkE",
+    "url": "https://www.youtube.com/shorts/pbJiR9BxCkE",
+    "visibility": "public",
+    "publishedOn": "2026-11-22"
+  },
+  "facebook": {
+    "status": "published",
+    "account": "Byte Verse Toon",
+    "pageAssetId": "1379834225219247",
+    "postedAt": "2026-11-22T01:06:00+06:00",
+    "crosspostedToInstagram": true,
+    "publicUrl": "not_recorded"
+  },
+  "instagram": {
+    "status": "published",
+    "account": "byteversetoon",
+    "postedAt": "2026-11-22T01:06:00+06:00",
+    "publicUrl": "not_recorded"
+  },
+  "statusVerifiedOn": "2026-12-18",
+  "notes": "Record created retroactively from a read-only check of YouTube Studio and Meta Business Suite on 2026-12-18. Facebook/Instagram post URLs were not captured."
+}

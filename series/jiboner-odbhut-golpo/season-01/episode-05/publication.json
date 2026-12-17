@@ -1,0 +1,30 @@
+{
+  "episode": 5,
+  "title": "প্রমোশন, নাকি ফাঁদ? | জীবনের অদ্ভুত গল্প • পর্ব ০৫",
+  "status": "published",
+  "timezone": "Asia/Dhaka",
+  "youtube": {
+    "status": "published",
+    "account": "ByteVerseToon",
+    "id": "ZzkJw-3PNxM",
+    "url": "https://www.youtube.com/shorts/ZzkJw-3PNxM",
+    "visibility": "public",
+    "publishedOn": "2026-11-19"
+  },
+  "facebook": {
+    "status": "published",
+    "account": "Byte Verse Toon",
+    "pageAssetId": "1379834225219247",
+    "postedAt": "2026-11-19T23:00:00+06:00",
+    "crosspostedToInstagram": true,
+    "publicUrl": "not_recorded"
+  },
+  "instagram": {
+    "status": "published",
+    "account": "byteversetoon",
+    "postedAt": "2026-11-19T23:00:00+06:00",
+    "publicUrl": "not_recorded"
+  },
+  "statusVerifiedOn": "2026-12-18",
+  "notes": "Record created retroactively from a read-only check of YouTube Studio and Meta Business Suite on 2026-12-18. Facebook/Instagram post URLs were not captured."
+}

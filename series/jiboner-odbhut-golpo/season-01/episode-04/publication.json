@@ -2,22 +2,32 @@
   "episode": 4,
   "sourceVersion": "final-v4",
   "title": "যাকে সবাই গরিব ভাবত | জীবনের অদ্ভুত গল্প • পর্ব ০৪",
-  "status": "scheduled",
+  "status": "published",
   "scheduledFor": "2026-11-17T20:00:00+06:00",
   "timezone": "Asia/Dhaka",
   "confirmedOn": "2026-11-17",
-  "youtube": "https://www.youtube.com/shorts/a3wxo3shqHg",
+  "youtube": {
+    "status": "published",
+    "account": "ByteVerseToon",
+    "id": "a3wxo3shqHg",
+    "url": "https://www.youtube.com/shorts/a3wxo3shqHg",
+    "visibility": "public"
+  },
   "facebook": {
     "account": "Byte Verse Toon",
-    "status": "scheduled",
-    "publicUrl": "not_yet_available"
+    "status": "published",
+    "postedAt": "2026-11-17T20:00:00+06:00",
+    "publicUrl": "not_recorded"
   },
   "instagram": {
     "account": "byteversetoon",
-    "status": "scheduled",
-    "publicUrl": "not_yet_available"
+    "status": "published",
+    "postedAt": "2026-11-17T20:00:00+06:00",
+    "publicUrl": "not_recorded"
   },
   "mediaSha256": "DDB740E133FB37BBF7312FF398EE1B731FAEC7023EE6D7B84DAC72267C640BCF",
   "evidence": "local social-setup/jiboner-episode-04-v4 schedule manifest and confirmation screenshots",
-  "notes": "Native platform schedules confirmed; not a claim that the posts are already public. Meta automatic captions remain enabled."
+  "notes": "Scheduled posts went live 2026-11-17 20:00 Asia/Dhaka. Verified public in YouTube Studio and Meta Business Suite on 2026-12-18 (read-only check). Facebook and Instagram were posted as separate Meta posts, not one crosspost.",
+  "publishedAt": "2026-11-17T20:00:00+06:00",
+  "statusVerifiedOn": "2026-12-18"
 }

@@ -37,3 +37,5 @@ Current full listening and current preview approval remain pending.
 
 No platform publication is authorized by animation approval. Final 1080p export
 waits for explicit approval of the current review. Cleanup requires a new plan.
+
+Status update (2026-12-18): this episode is published on YouTube, Facebook and Instagram. This was verified in a read-only platform check, and the record is in publication.json.
