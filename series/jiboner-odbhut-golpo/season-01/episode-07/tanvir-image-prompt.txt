@@ -1,0 +1,13 @@
+Use the attached character sheet only as the style reference. Create a NEW character in exactly the same art style, not the same person.
+
+Transparent true-alpha landscape PNG. Four equal columns in one row, one waist-up view of the same character per column, same scale and same waist baseline, wide empty gutters so no arm or bag touches the next column. No text, labels, background, borders or other characters.
+
+Style: expressive 2D Bengali urban animation, dark ink outlines, painterly cel shading, warm sunlight edges.
+
+Character: Tanvir, a Bangladeshi man aged 23, a junior office worker. Slim, narrow shoulders, short neat side-parted black hair, clean-shaven youthful oval face, thin round glasses, gentle eyes. Plain olive-green full-sleeve shirt, beige cloth shoulder bag, dark trousers. He must look clearly different from the man in the reference.
+
+Four right-facing poses, left to right:
+1. Sad and worried, mouth closed, holding a plain white tea mug close to his chest.
+2. Looking down at a phone in his hand, surprised and hopeful, mouth closed.
+3. Small warm relieved smile, mouth closed, holding the same white tea mug.
+4. Innocent, completely serious face, speaking with mouth slightly open, one hand raised in a small questioning gesture.

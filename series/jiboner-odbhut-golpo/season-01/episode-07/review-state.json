@@ -1,0 +1,17 @@
+{
+  "episode": 7,
+  "title": "সত্যি বলার শাস্তি",
+  "storyApproved": "accepted by supplying a recording of the full draft, 2026-12-18",
+  "voiceApproved": "supplied by user 2026-12-18",
+  "voice": "Cartesia sonic-3.6, zakaria-bijoy-bangla",
+  "voiceSha256": "ef832635240726bfe8d7daf2102aacc8cbb5564dbaa4f4830e8cc14642039d5a",
+  "sourceDurationSeconds": 118.32,
+  "voiceEdits": [],
+  "status": "waiting_for_artwork",
+  "creativeApproval": "pending",
+  "fullListeningReview": "pending",
+  "publication": "not_authorized",
+  "notes": [
+    "Local speech recognition followed the full script in order, except 2.8-9.1s, which it could not read. This is not a listening approval."
+  ]
+}
