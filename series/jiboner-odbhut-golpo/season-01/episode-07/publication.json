@@ -1,0 +1,27 @@
+{
+  "episode": 7,
+  "title": "সত্যি বলার শাস্তি | জীবনের অদ্ভুত গল্প • পর্ব ০৭",
+  "status": "scheduled",
+  "scheduledFor": "2026-12-21T20:00:00+06:00",
+  "timezone": "Asia/Dhaka",
+  "scheduledOn": "2026-12-20",
+  "youtube": {
+    "account": "ByteVerseToon",
+    "status": "scheduled",
+    "id": "uehatU-JOB0",
+    "url": "https://www.youtube.com/shorts/uehatU-JOB0",
+    "visibility": "private until scheduled time"
+  },
+  "facebook": {
+    "account": "Byte Verse Toon",
+    "status": "scheduled",
+    "publicUrl": "not_recorded"
+  },
+  "instagram": {
+    "account": "byteversetoon",
+    "status": "scheduled",
+    "publicUrl": "not_recorded"
+  },
+  "mediaSha256": "813576c956fe2fffa4bdad55e47b83b18ff25d6f39102eb3b7efe70bfc507c17",
+  "notes": "Custom cover on all three. Bangla subtitles on YouTube; captions 5-8 retimed in captions.bn.srt. The burned-in one-word caption for Tanvir's name never appears in the final video because its source timing was inverted. Meta defaults (Facebook Page story share, auto captions) left on. Going live is not yet verified."
+}
