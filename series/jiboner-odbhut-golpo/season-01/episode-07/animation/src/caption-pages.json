@@ -1,0 +1,2480 @@
+[
+ {
+  "who": "sajid",
+  "start": 0,
+  "end": 1.983,
+  "words": [
+   {
+    "text": "দোস্ত,",
+    "start": 0,
+    "end": 0.567,
+    "who": "sajid",
+    "segment": "0"
+   },
+   {
+    "text": "ভুলটা",
+    "start": 0.767,
+    "end": 1.138,
+    "who": "sajid",
+    "segment": "0"
+   },
+   {
+    "text": "আমার",
+    "start": 1.138,
+    "end": 1.436,
+    "who": "sajid",
+    "segment": "0"
+   },
+   {
+    "text": "ছিল।",
+    "start": 1.436,
+    "end": 1.733,
+    "who": "sajid",
+    "segment": "0"
+   }
+  ]
+ },
+ {
+  "who": "sajid",
+  "start": 2.067,
+  "end": 3.04,
+  "words": [
+   {
+    "text": "কাউকে",
+    "start": 2.067,
+    "end": 2.368,
+    "who": "sajid",
+    "segment": "0"
+   },
+   {
+    "text": "বলিস",
+    "start": 2.368,
+    "end": 2.609,
+    "who": "sajid",
+    "segment": "0"
+   },
+   {
+    "text": "না।",
+    "start": 2.609,
+    "end": 2.79,
+    "who": "sajid",
+    "segment": "0"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 3.54,
+  "end": 4.58,
+  "words": [
+   {
+    "text": "সাজিদের",
+    "start": 3.54,
+    "end": 3.995,
+    "who": "narrator",
+    "segment": "1"
+   },
+   {
+    "text": "কথায়",
+    "start": 3.995,
+    "end": 4.32,
+    "who": "narrator",
+    "segment": "1"
+   },
+   {
+    "text": "রাফি",
+    "start": 4.32,
+    "end": 4.58,
+    "who": "narrator",
+    "segment": "1"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 4.58,
+  "end": 5.35,
+  "words": [
+   {
+    "text": "থমকে",
+    "start": 4.58,
+    "end": 4.84,
+    "who": "narrator",
+    "segment": "1"
+   },
+   {
+    "text": "গেল।",
+    "start": 4.84,
+    "end": 5.1,
+    "who": "narrator",
+    "segment": "1"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 5.71,
+  "end": 7.733,
+  "words": [
+   {
+    "text": "কাচের",
+    "start": 5.71,
+    "end": 6.15,
+    "who": "narrator",
+    "segment": "2"
+   },
+   {
+    "text": "ওপাশে",
+    "start": 6.15,
+    "end": 6.589,
+    "who": "narrator",
+    "segment": "2"
+   },
+   {
+    "text": "ব্যাগ",
+    "start": 6.589,
+    "end": 7.029,
+    "who": "narrator",
+    "segment": "2"
+   },
+   {
+    "text": "গোছাচ্ছে",
+    "start": 7.029,
+    "end": 7.733,
+    "who": "narrator",
+    "segment": "2"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 7.733,
+  "end": 8.95,
+  "words": [
+   {
+    "text": "নতুন",
+    "start": 7.733,
+    "end": 8.084,
+    "who": "narrator",
+    "segment": "2"
+   },
+   {
+    "text": "ছেলেটা।",
+    "start": 8.084,
+    "end": 8.7,
+    "who": "narrator",
+    "segment": "2"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 9.467,
+  "end": 9.347,
+  "words": [
+   {
+    "text": "তানভীর।",
+    "start": 9.467,
+    "end": 9.347,
+    "who": "narrator",
+    "segment": "2"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 9.347,
+  "end": 10.75,
+  "words": [
+   {
+    "text": "আজই",
+    "start": 9.347,
+    "end": 9.613,
+    "who": "narrator",
+    "segment": "2"
+   },
+   {
+    "text": "তার",
+    "start": 9.613,
+    "end": 9.879,
+    "who": "narrator",
+    "segment": "2"
+   },
+   {
+    "text": "শেষ",
+    "start": 9.879,
+    "end": 10.145,
+    "who": "narrator",
+    "segment": "2"
+   },
+   {
+    "text": "দিন।",
+    "start": 10.145,
+    "end": 10.5,
+    "who": "narrator",
+    "segment": "2"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 10.96,
+  "end": 11.894,
+  "words": [
+   {
+    "text": "তিন",
+    "start": 10.96,
+    "end": 11.176,
+    "who": "narrator",
+    "segment": "3"
+   },
+   {
+    "text": "দিন",
+    "start": 11.176,
+    "end": 11.391,
+    "who": "narrator",
+    "segment": "3"
+   },
+   {
+    "text": "আগে",
+    "start": 11.391,
+    "end": 11.607,
+    "who": "narrator",
+    "segment": "3"
+   },
+   {
+    "text": "একটা",
+    "start": 11.607,
+    "end": 11.894,
+    "who": "narrator",
+    "segment": "3"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 11.894,
+  "end": 13.402,
+  "words": [
+   {
+    "text": "টেস্ট",
+    "start": 11.894,
+    "end": 12.253,
+    "who": "narrator",
+    "segment": "3"
+   },
+   {
+    "text": "মেসেজ",
+    "start": 12.253,
+    "end": 12.612,
+    "who": "narrator",
+    "segment": "3"
+   },
+   {
+    "text": "চলে",
+    "start": 12.612,
+    "end": 12.828,
+    "who": "narrator",
+    "segment": "3"
+   },
+   {
+    "text": "গিয়েছিল",
+    "start": 12.828,
+    "end": 13.402,
+    "who": "narrator",
+    "segment": "3"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 13.402,
+  "end": 14.193,
+  "words": [
+   {
+    "text": "চার",
+    "start": 13.402,
+    "end": 13.618,
+    "who": "narrator",
+    "segment": "3"
+   },
+   {
+    "text": "হাজার",
+    "start": 13.618,
+    "end": 13.977,
+    "who": "narrator",
+    "segment": "3"
+   },
+   {
+    "text": "আসল",
+    "start": 13.977,
+    "end": 14.193,
+    "who": "narrator",
+    "segment": "3"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 14.193,
+  "end": 15.52,
+  "words": [
+   {
+    "text": "কাস্টমারের",
+    "start": 14.193,
+    "end": 14.911,
+    "who": "narrator",
+    "segment": "3"
+   },
+   {
+    "text": "ফোনে।",
+    "start": 14.911,
+    "end": 15.27,
+    "who": "narrator",
+    "segment": "3"
+   }
+  ]
+ },
+ {
+  "who": "message",
+  "start": 15.82,
+  "end": 16.767,
+  "words": [
+   {
+    "text": "অভিনন্দন!",
+    "start": 15.82,
+    "end": 16.6,
+    "who": "message",
+    "segment": "4"
+   }
+  ]
+ },
+ {
+  "who": "message",
+  "start": 16.767,
+  "end": 18.48,
+  "words": [
+   {
+    "text": "আপনি",
+    "start": 16.767,
+    "end": 17.075,
+    "who": "message",
+    "segment": "4"
+   },
+   {
+    "text": "একটি",
+    "start": 17.075,
+    "end": 17.383,
+    "who": "message",
+    "segment": "4"
+   },
+   {
+    "text": "গরু",
+    "start": 17.383,
+    "end": 17.614,
+    "who": "message",
+    "segment": "4"
+   },
+   {
+    "text": "জিতেছেন।",
+    "start": 17.614,
+    "end": 18.23,
+    "who": "message",
+    "segment": "4"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 19.0,
+  "end": 20.354,
+  "words": [
+   {
+    "text": "পরদিন",
+    "start": 19.0,
+    "end": 19.322,
+    "who": "narrator",
+    "segment": "5"
+   },
+   {
+    "text": "সকালে",
+    "start": 19.322,
+    "end": 19.645,
+    "who": "narrator",
+    "segment": "5"
+   },
+   {
+    "text": "অফিসের",
+    "start": 19.645,
+    "end": 20.032,
+    "who": "narrator",
+    "segment": "5"
+   },
+   {
+    "text": "সামনে",
+    "start": 20.032,
+    "end": 20.354,
+    "who": "narrator",
+    "segment": "5"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 20.354,
+  "end": 21.193,
+  "words": [
+   {
+    "text": "দড়ি",
+    "start": 20.354,
+    "end": 20.612,
+    "who": "narrator",
+    "segment": "5"
+   },
+   {
+    "text": "হাতে",
+    "start": 20.612,
+    "end": 20.87,
+    "who": "narrator",
+    "segment": "5"
+   },
+   {
+    "text": "তিনজন",
+    "start": 20.87,
+    "end": 21.193,
+    "who": "narrator",
+    "segment": "5"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 21.193,
+  "end": 22.41,
+  "words": [
+   {
+    "text": "দাঁড়িয়ে",
+    "start": 21.193,
+    "end": 21.773,
+    "who": "narrator",
+    "segment": "5"
+   },
+   {
+    "text": "ছিলেন।",
+    "start": 21.773,
+    "end": 22.16,
+    "who": "narrator",
+    "segment": "5"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 22.9,
+  "end": 24.33,
+  "words": [
+   {
+    "text": "মেসেজটা",
+    "start": 22.9,
+    "end": 23.335,
+    "who": "narrator",
+    "segment": "6"
+   },
+   {
+    "text": "গিয়েছিল",
+    "start": 23.335,
+    "end": 23.832,
+    "who": "narrator",
+    "segment": "6"
+   },
+   {
+    "text": "তানভীরের",
+    "start": 23.832,
+    "end": 24.33,
+    "who": "narrator",
+    "segment": "6"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 24.33,
+  "end": 25.45,
+  "words": [
+   {
+    "text": "কম্পিউটার",
+    "start": 24.33,
+    "end": 24.889,
+    "who": "narrator",
+    "segment": "6"
+   },
+   {
+    "text": "থেকে।",
+    "start": 24.889,
+    "end": 25.2,
+    "who": "narrator",
+    "segment": "6"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 25.867,
+  "end": 27.151,
+  "words": [
+   {
+    "text": "টিমের",
+    "start": 25.867,
+    "end": 26.188,
+    "who": "narrator",
+    "segment": "6"
+   },
+   {
+    "text": "গ্রুপে",
+    "start": 26.188,
+    "end": 26.573,
+    "who": "narrator",
+    "segment": "6"
+   },
+   {
+    "text": "সবাই",
+    "start": 26.573,
+    "end": 26.83,
+    "who": "narrator",
+    "segment": "6"
+   },
+   {
+    "text": "তাকেই",
+    "start": 26.83,
+    "end": 27.151,
+    "who": "narrator",
+    "segment": "6"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 27.151,
+  "end": 27.6,
+  "words": [
+   {
+    "text": "দোষ",
+    "start": 27.151,
+    "end": 27.343,
+    "who": "narrator",
+    "segment": "6"
+   },
+   {
+    "text": "দিল।",
+    "start": 27.343,
+    "end": 27.6,
+    "who": "narrator",
+    "segment": "6"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 27.6,
+  "end": 30.01,
+  "words": [
+   {
+    "text": "সাজিদ",
+    "start": 27.6,
+    "end": 28.2,
+    "who": "narrator",
+    "segment": "7"
+   },
+   {
+    "text": "নিচু",
+    "start": 28.2,
+    "end": 28.68,
+    "who": "narrator",
+    "segment": "7"
+   },
+   {
+    "text": "স্বরে",
+    "start": 28.68,
+    "end": 29.28,
+    "who": "narrator",
+    "segment": "7"
+   },
+   {
+    "text": "বলল,",
+    "start": 29.28,
+    "end": 29.76,
+    "who": "narrator",
+    "segment": "7"
+   }
+  ]
+ },
+ {
+  "who": "sajid",
+  "start": 30.21,
+  "end": 31.259,
+  "words": [
+   {
+    "text": "সেদিন",
+    "start": 30.21,
+    "end": 30.519,
+    "who": "sajid",
+    "segment": "8"
+   },
+   {
+    "text": "ওর",
+    "start": 30.519,
+    "end": 30.642,
+    "who": "sajid",
+    "segment": "8"
+   },
+   {
+    "text": "কম্পিউটারে",
+    "start": 30.642,
+    "end": 31.259,
+    "who": "sajid",
+    "segment": "8"
+   }
+  ]
+ },
+ {
+  "who": "sajid",
+  "start": 31.259,
+  "end": 32.25,
+  "words": [
+   {
+    "text": "আমি",
+    "start": 31.259,
+    "end": 31.444,
+    "who": "sajid",
+    "segment": "8"
+   },
+   {
+    "text": "বসেছিলাম।",
+    "start": 31.444,
+    "end": 32.0,
+    "who": "sajid",
+    "segment": "8"
+   }
+  ]
+ },
+ {
+  "who": "rafi",
+  "start": 32.59,
+  "end": 33.76,
+  "words": [
+   {
+    "text": "তিন",
+    "start": 32.59,
+    "end": 32.787,
+    "who": "rafi",
+    "segment": "9"
+   },
+   {
+    "text": "দিন",
+    "start": 32.787,
+    "end": 32.984,
+    "who": "rafi",
+    "segment": "9"
+   },
+   {
+    "text": "চুপ",
+    "start": 32.984,
+    "end": 33.181,
+    "who": "rafi",
+    "segment": "9"
+   },
+   {
+    "text": "ছিলি?",
+    "start": 33.181,
+    "end": 33.51,
+    "who": "rafi",
+    "segment": "9"
+   }
+  ]
+ },
+ {
+  "who": "sajid",
+  "start": 34.02,
+  "end": 36.22,
+  "words": [
+   {
+    "text": "ভেবেছিলাম,",
+    "start": 34.02,
+    "end": 34.733,
+    "who": "sajid",
+    "segment": "10"
+   },
+   {
+    "text": "সবাই",
+    "start": 35.067,
+    "end": 35.345,
+    "who": "sajid",
+    "segment": "10"
+   },
+   {
+    "text": "ভুলে",
+    "start": 35.345,
+    "end": 35.623,
+    "who": "sajid",
+    "segment": "10"
+   },
+   {
+    "text": "যাবে।",
+    "start": 35.623,
+    "end": 35.97,
+    "who": "sajid",
+    "segment": "10"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 36.93,
+  "end": 38.289,
+  "words": [
+   {
+    "text": "পেমেন্টের",
+    "start": 36.93,
+    "end": 37.512,
+    "who": "narrator",
+    "segment": "11"
+   },
+   {
+    "text": "ঝামেলা",
+    "start": 37.512,
+    "end": 37.9,
+    "who": "narrator",
+    "segment": "11"
+   },
+   {
+    "text": "মিটতেই",
+    "start": 37.9,
+    "end": 38.289,
+    "who": "narrator",
+    "segment": "11"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 38.289,
+  "end": 39.324,
+  "words": [
+   {
+    "text": "টিম",
+    "start": 38.289,
+    "end": 38.483,
+    "who": "narrator",
+    "segment": "11"
+   },
+   {
+    "text": "লিডের",
+    "start": 38.483,
+    "end": 38.806,
+    "who": "narrator",
+    "segment": "11"
+   },
+   {
+    "text": "পদটা",
+    "start": 38.806,
+    "end": 39.065,
+    "who": "narrator",
+    "segment": "11"
+   },
+   {
+    "text": "ফিরে",
+    "start": 39.065,
+    "end": 39.324,
+    "who": "narrator",
+    "segment": "11"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 39.324,
+  "end": 40.35,
+  "words": [
+   {
+    "text": "পেয়েছে",
+    "start": 39.324,
+    "end": 39.777,
+    "who": "narrator",
+    "segment": "11"
+   },
+   {
+    "text": "রাফি।",
+    "start": 39.777,
+    "end": 40.1,
+    "who": "narrator",
+    "segment": "11"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 40.8,
+  "end": 42.42,
+  "words": [
+   {
+    "text": "তানভীর",
+    "start": 40.8,
+    "end": 41.211,
+    "who": "narrator",
+    "segment": "11"
+   },
+   {
+    "text": "তারই",
+    "start": 41.211,
+    "end": 41.485,
+    "who": "narrator",
+    "segment": "11"
+   },
+   {
+    "text": "টিমের",
+    "start": 41.485,
+    "end": 41.828,
+    "who": "narrator",
+    "segment": "11"
+   },
+   {
+    "text": "ছেলে।",
+    "start": 41.828,
+    "end": 42.17,
+    "who": "narrator",
+    "segment": "11"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 42.69,
+  "end": 44.312,
+  "words": [
+   {
+    "text": "আর",
+    "start": 42.69,
+    "end": 42.845,
+    "who": "narrator",
+    "segment": "12"
+   },
+   {
+    "text": "‘কাউকে",
+    "start": 42.845,
+    "end": 43.308,
+    "who": "narrator",
+    "segment": "12"
+   },
+   {
+    "text": "বলিস",
+    "start": 43.308,
+    "end": 43.617,
+    "who": "narrator",
+    "segment": "12"
+   },
+   {
+    "text": "না’—একদিন",
+    "start": 43.617,
+    "end": 44.312,
+    "who": "narrator",
+    "segment": "12"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 44.312,
+  "end": 45.085,
+  "words": [
+   {
+    "text": "এই",
+    "start": 44.312,
+    "end": 44.467,
+    "who": "narrator",
+    "segment": "12"
+   },
+   {
+    "text": "কথাটাই",
+    "start": 44.467,
+    "end": 44.931,
+    "who": "narrator",
+    "segment": "12"
+   },
+   {
+    "text": "সে",
+    "start": 44.931,
+    "end": 45.085,
+    "who": "narrator",
+    "segment": "12"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 45.085,
+  "end": 46.417,
+  "words": [
+   {
+    "text": "সাজিদকে",
+    "start": 45.085,
+    "end": 45.626,
+    "who": "narrator",
+    "segment": "12"
+   },
+   {
+    "text": "বলেছিল।",
+    "start": 45.626,
+    "end": 46.167,
+    "who": "narrator",
+    "segment": "12"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 46.567,
+  "end": 48.0,
+  "words": [
+   {
+    "text": "সাজিদ",
+    "start": 46.567,
+    "end": 46.929,
+    "who": "narrator",
+    "segment": "12"
+   },
+   {
+    "text": "কথাটা",
+    "start": 46.929,
+    "end": 47.292,
+    "who": "narrator",
+    "segment": "12"
+   },
+   {
+    "text": "রাখেনি।",
+    "start": 47.292,
+    "end": 47.8,
+    "who": "narrator",
+    "segment": "12"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 48.0,
+  "end": 49.46,
+  "words": [
+   {
+    "text": "রাফি",
+    "start": 48.0,
+    "end": 48.255,
+    "who": "narrator",
+    "segment": "13"
+   },
+   {
+    "text": "ঘড়ির",
+    "start": 48.255,
+    "end": 48.573,
+    "who": "narrator",
+    "segment": "13"
+   },
+   {
+    "text": "দিকে",
+    "start": 48.573,
+    "end": 48.828,
+    "who": "narrator",
+    "segment": "13"
+   },
+   {
+    "text": "তাকাল।",
+    "start": 48.828,
+    "end": 49.21,
+    "who": "narrator",
+    "segment": "13"
+   }
+  ]
+ },
+ {
+  "who": "rafi",
+  "start": 49.71,
+  "end": 51.067,
+  "words": [
+   {
+    "text": "পাঁচটার",
+    "start": 49.71,
+    "end": 50.115,
+    "who": "rafi",
+    "segment": "14"
+   },
+   {
+    "text": "মধ্যে",
+    "start": 50.115,
+    "end": 50.404,
+    "who": "rafi",
+    "segment": "14"
+   },
+   {
+    "text": "তুই",
+    "start": 50.404,
+    "end": 50.578,
+    "who": "rafi",
+    "segment": "14"
+   },
+   {
+    "text": "বলবি।",
+    "start": 50.578,
+    "end": 50.867,
+    "who": "rafi",
+    "segment": "14"
+   }
+  ]
+ },
+ {
+  "who": "rafi",
+  "start": 51.067,
+  "end": 51.98,
+  "words": [
+   {
+    "text": "না",
+    "start": 51.067,
+    "end": 51.214,
+    "who": "rafi",
+    "segment": "14"
+   },
+   {
+    "text": "হলে",
+    "start": 51.214,
+    "end": 51.435,
+    "who": "rafi",
+    "segment": "14"
+   },
+   {
+    "text": "আমি।",
+    "start": 51.435,
+    "end": 51.73,
+    "who": "rafi",
+    "segment": "14"
+   }
+  ]
+ },
+ {
+  "who": "sajid",
+  "start": 52.53,
+  "end": 53.8,
+  "words": [
+   {
+    "text": "প্রতিশোধ",
+    "start": 52.53,
+    "end": 53.115,
+    "who": "sajid",
+    "segment": "15"
+   },
+   {
+    "text": "নিচ্ছিস?",
+    "start": 53.115,
+    "end": 53.7,
+    "who": "sajid",
+    "segment": "15"
+   }
+  ]
+ },
+ {
+  "who": "rafi",
+  "start": 53.8,
+  "end": 54.417,
+  "words": [
+   {
+    "text": "না।",
+    "start": 53.8,
+    "end": 54.167,
+    "who": "rafi",
+    "segment": "16"
+   }
+  ]
+ },
+ {
+  "who": "rafi",
+  "start": 54.6,
+  "end": 55.483,
+  "words": [
+   {
+    "text": "সেদিন",
+    "start": 54.6,
+    "end": 54.894,
+    "who": "rafi",
+    "segment": "16"
+   },
+   {
+    "text": "তুই",
+    "start": 54.894,
+    "end": 55.071,
+    "who": "rafi",
+    "segment": "16"
+   },
+   {
+    "text": "আমাকে",
+    "start": 55.071,
+    "end": 55.366,
+    "who": "rafi",
+    "segment": "16"
+   },
+   {
+    "text": "না",
+    "start": 55.366,
+    "end": 55.483,
+    "who": "rafi",
+    "segment": "16"
+   }
+  ]
+ },
+ {
+  "who": "rafi",
+  "start": 55.483,
+  "end": 56.6,
+  "words": [
+   {
+    "text": "জানিয়ে",
+    "start": 55.483,
+    "end": 55.896,
+    "who": "rafi",
+    "segment": "16"
+   },
+   {
+    "text": "বলেছিলি।",
+    "start": 55.896,
+    "end": 56.367,
+    "who": "rafi",
+    "segment": "16"
+   }
+  ]
+ },
+ {
+  "who": "rafi",
+  "start": 56.6,
+  "end": 57.93,
+  "words": [
+   {
+    "text": "আমি",
+    "start": 56.6,
+    "end": 56.771,
+    "who": "rafi",
+    "segment": "16"
+   },
+   {
+    "text": "তোকে",
+    "start": 56.771,
+    "end": 56.998,
+    "who": "rafi",
+    "segment": "16"
+   },
+   {
+    "text": "জানিয়ে",
+    "start": 56.998,
+    "end": 57.396,
+    "who": "rafi",
+    "segment": "16"
+   },
+   {
+    "text": "বলছি।",
+    "start": 57.396,
+    "end": 57.68,
+    "who": "rafi",
+    "segment": "16"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 58.37,
+  "end": 59.85,
+  "words": [
+   {
+    "text": "পাঁচটা",
+    "start": 58.37,
+    "end": 58.739,
+    "who": "narrator",
+    "segment": "17"
+   },
+   {
+    "text": "বাজতে",
+    "start": 58.739,
+    "end": 59.046,
+    "who": "narrator",
+    "segment": "17"
+   },
+   {
+    "text": "দুই",
+    "start": 59.046,
+    "end": 59.231,
+    "who": "narrator",
+    "segment": "17"
+   },
+   {
+    "text": "মিনিট।",
+    "start": 59.231,
+    "end": 59.6,
+    "who": "narrator",
+    "segment": "17"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 60.0,
+  "end": 60.94,
+  "words": [
+   {
+    "text": "সাজিদ",
+    "start": 60.0,
+    "end": 60.294,
+    "who": "narrator",
+    "segment": "17"
+   },
+   {
+    "text": "ম্যানেজারের",
+    "start": 60.294,
+    "end": 60.94,
+    "who": "narrator",
+    "segment": "17"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 60.94,
+  "end": 61.66,
+  "words": [
+   {
+    "text": "ঘরে",
+    "start": 60.94,
+    "end": 61.116,
+    "who": "narrator",
+    "segment": "17"
+   },
+   {
+    "text": "ঢুকল।",
+    "start": 61.116,
+    "end": 61.41,
+    "who": "narrator",
+    "segment": "17"
+   }
+  ]
+ },
+ {
+  "who": "sajid",
+  "start": 61.91,
+  "end": 62.962,
+  "words": [
+   {
+    "text": "স্যার,",
+    "start": 61.91,
+    "end": 62.367,
+    "who": "sajid",
+    "segment": "18"
+   },
+   {
+    "text": "মেসেজটা",
+    "start": 62.567,
+    "end": 62.962,
+    "who": "sajid",
+    "segment": "18"
+   }
+  ]
+ },
+ {
+  "who": "sajid",
+  "start": 62.962,
+  "end": 64.117,
+  "words": [
+   {
+    "text": "আমি",
+    "start": 62.962,
+    "end": 63.132,
+    "who": "sajid",
+    "segment": "18"
+   },
+   {
+    "text": "পাঠিয়েছিলাম।",
+    "start": 63.132,
+    "end": 63.867,
+    "who": "sajid",
+    "segment": "18"
+   }
+  ]
+ },
+ {
+  "who": "sajid",
+  "start": 64.133,
+  "end": 64.7,
+  "words": [
+   {
+    "text": "তানভীর",
+    "start": 64.133,
+    "end": 64.511,
+    "who": "sajid",
+    "segment": "18"
+   },
+   {
+    "text": "না।",
+    "start": 64.511,
+    "end": 64.7,
+    "who": "sajid",
+    "segment": "18"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 64.7,
+  "end": 65.802,
+  "words": [
+   {
+    "text": "ম্যানেজার",
+    "start": 64.7,
+    "end": 65.361,
+    "who": "narrator",
+    "segment": "19"
+   },
+   {
+    "text": "চশমাটা",
+    "start": 65.361,
+    "end": 65.802,
+    "who": "narrator",
+    "segment": "19"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 65.802,
+  "end": 66.86,
+  "words": [
+   {
+    "text": "খুলে",
+    "start": 65.802,
+    "end": 66.096,
+    "who": "narrator",
+    "segment": "19"
+   },
+   {
+    "text": "রাখলেন।",
+    "start": 66.096,
+    "end": 66.61,
+    "who": "narrator",
+    "segment": "19"
+   }
+  ]
+ },
+ {
+  "who": "manager",
+  "start": 67.16,
+  "end": 69.25,
+  "words": [
+   {
+    "text": "সত্যিটা",
+    "start": 67.16,
+    "end": 67.728,
+    "who": "manager",
+    "segment": "20"
+   },
+   {
+    "text": "বলেছ,",
+    "start": 67.728,
+    "end": 68.133,
+    "who": "manager",
+    "segment": "20"
+   },
+   {
+    "text": "ভালো",
+    "start": 68.267,
+    "end": 68.593,
+    "who": "manager",
+    "segment": "20"
+   },
+   {
+    "text": "করেছ।",
+    "start": 68.593,
+    "end": 69.0,
+    "who": "manager",
+    "segment": "20"
+   }
+  ]
+ },
+ {
+  "who": "manager",
+  "start": 69.367,
+  "end": 70.1,
+  "words": [
+   {
+    "text": "তানভীর",
+    "start": 69.367,
+    "end": 69.733,
+    "who": "manager",
+    "segment": "20"
+   },
+   {
+    "text": "থাকছে।",
+    "start": 69.733,
+    "end": 70.1,
+    "who": "manager",
+    "segment": "20"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 70.1,
+  "end": 71.84,
+  "words": [
+   {
+    "text": "সাজিদ",
+    "start": 70.1,
+    "end": 70.597,
+    "who": "narrator",
+    "segment": "21"
+   },
+   {
+    "text": "হাঁফ",
+    "start": 70.597,
+    "end": 70.994,
+    "who": "narrator",
+    "segment": "21"
+   },
+   {
+    "text": "ছাড়ল।",
+    "start": 70.994,
+    "end": 71.59,
+    "who": "narrator",
+    "segment": "21"
+   }
+  ]
+ },
+ {
+  "who": "manager",
+  "start": 72.13,
+  "end": 73.232,
+  "words": [
+   {
+    "text": "তবে",
+    "start": 72.13,
+    "end": 72.304,
+    "who": "manager",
+    "segment": "22"
+   },
+   {
+    "text": "নতুন",
+    "start": 72.304,
+    "end": 72.536,
+    "who": "manager",
+    "segment": "22"
+   },
+   {
+    "text": "প্রজেক্টটা",
+    "start": 72.536,
+    "end": 73.116,
+    "who": "manager",
+    "segment": "22"
+   },
+   {
+    "text": "আর",
+    "start": 73.116,
+    "end": 73.232,
+    "who": "manager",
+    "segment": "22"
+   }
+  ]
+ },
+ {
+  "who": "manager",
+  "start": 73.232,
+  "end": 74.12,
+  "words": [
+   {
+    "text": "তুমি",
+    "start": 73.232,
+    "end": 73.464,
+    "who": "manager",
+    "segment": "22"
+   },
+   {
+    "text": "দেখছ",
+    "start": 73.464,
+    "end": 73.696,
+    "who": "manager",
+    "segment": "22"
+   },
+   {
+    "text": "না।",
+    "start": 73.696,
+    "end": 73.87,
+    "who": "manager",
+    "segment": "22"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 74.35,
+  "end": 75.6,
+  "words": [
+   {
+    "text": "বাইরে",
+    "start": 74.35,
+    "end": 74.718,
+    "who": "narrator",
+    "segment": "23"
+   },
+   {
+    "text": "এসে",
+    "start": 74.718,
+    "end": 74.938,
+    "who": "narrator",
+    "segment": "23"
+   },
+   {
+    "text": "সাজিদ",
+    "start": 74.938,
+    "end": 75.306,
+    "who": "narrator",
+    "segment": "23"
+   },
+   {
+    "text": "বলল,",
+    "start": 75.306,
+    "end": 75.6,
+    "who": "narrator",
+    "segment": "23"
+   }
+  ]
+ },
+ {
+  "who": "sajid",
+  "start": 75.6,
+  "end": 77.34,
+  "words": [
+   {
+    "text": "সত্যি",
+    "start": 75.6,
+    "end": 76.014,
+    "who": "sajid",
+    "segment": "24"
+   },
+   {
+    "text": "বলার",
+    "start": 76.014,
+    "end": 76.345,
+    "who": "sajid",
+    "segment": "24"
+   },
+   {
+    "text": "এই",
+    "start": 76.345,
+    "end": 76.511,
+    "who": "sajid",
+    "segment": "24"
+   },
+   {
+    "text": "শাস্তি?",
+    "start": 76.511,
+    "end": 77.09,
+    "who": "sajid",
+    "segment": "24"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 77.84,
+  "end": 79.06,
+  "words": [
+   {
+    "text": "মায়া",
+    "start": 77.84,
+    "end": 78.213,
+    "who": "narrator",
+    "segment": "25"
+   },
+   {
+    "text": "মুখ",
+    "start": 78.213,
+    "end": 78.437,
+    "who": "narrator",
+    "segment": "25"
+   },
+   {
+    "text": "তুলল।",
+    "start": 78.437,
+    "end": 78.81,
+    "who": "narrator",
+    "segment": "25"
+   }
+  ]
+ },
+ {
+  "who": "maya",
+  "start": 79.39,
+  "end": 81.45,
+  "words": [
+   {
+    "text": "শাস্তিটা",
+    "start": 79.39,
+    "end": 80.114,
+    "who": "maya",
+    "segment": "26"
+   },
+   {
+    "text": "সত্যি",
+    "start": 80.114,
+    "end": 80.567,
+    "who": "maya",
+    "segment": "26"
+   },
+   {
+    "text": "বলার",
+    "start": 80.567,
+    "end": 80.928,
+    "who": "maya",
+    "segment": "26"
+   },
+   {
+    "text": "না।",
+    "start": 80.928,
+    "end": 81.2,
+    "who": "maya",
+    "segment": "26"
+   }
+  ]
+ },
+ {
+  "who": "maya",
+  "start": 81.867,
+  "end": 83.21,
+  "words": [
+   {
+    "text": "তিন",
+    "start": 81.867,
+    "end": 82.085,
+    "who": "maya",
+    "segment": "26"
+   },
+   {
+    "text": "দিন",
+    "start": 82.085,
+    "end": 82.304,
+    "who": "maya",
+    "segment": "26"
+   },
+   {
+    "text": "চুপ",
+    "start": 82.304,
+    "end": 82.523,
+    "who": "maya",
+    "segment": "26"
+   },
+   {
+    "text": "থাকার।",
+    "start": 82.523,
+    "end": 82.96,
+    "who": "maya",
+    "segment": "26"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 83.48,
+  "end": 84.7,
+  "words": [
+   {
+    "text": "সাজিদ",
+    "start": 83.48,
+    "end": 83.839,
+    "who": "narrator",
+    "segment": "27"
+   },
+   {
+    "text": "একটু",
+    "start": 83.839,
+    "end": 84.126,
+    "who": "narrator",
+    "segment": "27"
+   },
+   {
+    "text": "থেমে",
+    "start": 84.126,
+    "end": 84.413,
+    "who": "narrator",
+    "segment": "27"
+   },
+   {
+    "text": "বলল,",
+    "start": 84.413,
+    "end": 84.7,
+    "who": "narrator",
+    "segment": "27"
+   }
+  ]
+ },
+ {
+  "who": "sajid",
+  "start": 84.7,
+  "end": 86.633,
+  "words": [
+   {
+    "text": "যাই,",
+    "start": 84.7,
+    "end": 85.333,
+    "who": "sajid",
+    "segment": "28"
+   },
+   {
+    "text": "ছেলেটাকে",
+    "start": 85.7,
+    "end": 86.115,
+    "who": "sajid",
+    "segment": "28"
+   },
+   {
+    "text": "আড়ালে",
+    "start": 86.115,
+    "end": 86.426,
+    "who": "sajid",
+    "segment": "28"
+   },
+   {
+    "text": "ডেকে",
+    "start": 86.426,
+    "end": 86.633,
+    "who": "sajid",
+    "segment": "28"
+   }
+  ]
+ },
+ {
+  "who": "sajid",
+  "start": 86.633,
+  "end": 87.1,
+  "words": [
+   {
+    "text": "স্যরি",
+    "start": 86.633,
+    "end": 86.893,
+    "who": "sajid",
+    "segment": "28"
+   },
+   {
+    "text": "বলি।",
+    "start": 86.893,
+    "end": 87.1,
+    "who": "sajid",
+    "segment": "28"
+   }
+  ]
+ },
+ {
+  "who": "maya",
+  "start": 87.1,
+  "end": 87.94,
+  "words": [
+   {
+    "text": "দোষটা",
+    "start": 87.1,
+    "end": 87.482,
+    "who": "maya",
+    "segment": "29"
+   },
+   {
+    "text": "তো",
+    "start": 87.482,
+    "end": 87.635,
+    "who": "maya",
+    "segment": "29"
+   },
+   {
+    "text": "সবার",
+    "start": 87.635,
+    "end": 87.94,
+    "who": "maya",
+    "segment": "29"
+   }
+  ]
+ },
+ {
+  "who": "maya",
+  "start": 87.94,
+  "end": 89.183,
+  "words": [
+   {
+    "text": "সামনে",
+    "start": 87.94,
+    "end": 88.322,
+    "who": "maya",
+    "segment": "29"
+   },
+   {
+    "text": "পড়েছিল।",
+    "start": 88.322,
+    "end": 88.933,
+    "who": "maya",
+    "segment": "29"
+   }
+  ]
+ },
+ {
+  "who": "maya",
+  "start": 89.267,
+  "end": 90.2,
+  "words": [
+   {
+    "text": "স্যরিটা",
+    "start": 89.267,
+    "end": 89.651,
+    "who": "maya",
+    "segment": "29"
+   },
+   {
+    "text": "আড়ালে",
+    "start": 89.651,
+    "end": 89.98,
+    "who": "maya",
+    "segment": "29"
+   },
+   {
+    "text": "কেন?",
+    "start": 89.98,
+    "end": 90.2,
+    "who": "maya",
+    "segment": "29"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 90.2,
+  "end": 91.32,
+  "words": [
+   {
+    "text": "সাজিদ",
+    "start": 90.2,
+    "end": 90.6,
+    "who": "narrator",
+    "segment": "30"
+   },
+   {
+    "text": "ফোন",
+    "start": 90.6,
+    "end": 90.84,
+    "who": "narrator",
+    "segment": "30"
+   },
+   {
+    "text": "বের",
+    "start": 90.84,
+    "end": 91.08,
+    "who": "narrator",
+    "segment": "30"
+   },
+   {
+    "text": "করে",
+    "start": 91.08,
+    "end": 91.32,
+    "who": "narrator",
+    "segment": "30"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 91.32,
+  "end": 92.6,
+  "words": [
+   {
+    "text": "টিমের",
+    "start": 91.32,
+    "end": 91.72,
+    "who": "narrator",
+    "segment": "30"
+   },
+   {
+    "text": "গ্রুপে",
+    "start": 91.72,
+    "end": 92.2,
+    "who": "narrator",
+    "segment": "30"
+   },
+   {
+    "text": "লিখল,",
+    "start": 92.2,
+    "end": 92.6,
+    "who": "narrator",
+    "segment": "30"
+   }
+  ]
+ },
+ {
+  "who": "sajid",
+  "start": 92.6,
+  "end": 94.483,
+  "words": [
+   {
+    "text": "মেসেজটা",
+    "start": 92.6,
+    "end": 93.097,
+    "who": "sajid",
+    "segment": "31"
+   },
+   {
+    "text": "আমি",
+    "start": 93.097,
+    "end": 93.31,
+    "who": "sajid",
+    "segment": "31"
+   },
+   {
+    "text": "পাঠিয়েছিলাম।",
+    "start": 93.31,
+    "end": 94.233,
+    "who": "sajid",
+    "segment": "31"
+   }
+  ]
+ },
+ {
+  "who": "sajid",
+  "start": 94.6,
+  "end": 95.529,
+  "words": [
+   {
+    "text": "তানভীরের",
+    "start": 94.6,
+    "end": 95.095,
+    "who": "sajid",
+    "segment": "31"
+   },
+   {
+    "text": "কোনো",
+    "start": 95.095,
+    "end": 95.343,
+    "who": "sajid",
+    "segment": "31"
+   },
+   {
+    "text": "ভুল",
+    "start": 95.343,
+    "end": 95.529,
+    "who": "sajid",
+    "segment": "31"
+   }
+  ]
+ },
+ {
+  "who": "sajid",
+  "start": 95.529,
+  "end": 95.9,
+  "words": [
+   {
+    "text": "ছিল",
+    "start": 95.529,
+    "end": 95.714,
+    "who": "sajid",
+    "segment": "31"
+   },
+   {
+    "text": "না।",
+    "start": 95.714,
+    "end": 95.9,
+    "who": "sajid",
+    "segment": "31"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 95.9,
+  "end": 97.46,
+  "words": [
+   {
+    "text": "নিচে",
+    "start": 95.9,
+    "end": 96.303,
+    "who": "narrator",
+    "segment": "32"
+   },
+   {
+    "text": "নিজের",
+    "start": 96.303,
+    "end": 96.807,
+    "who": "narrator",
+    "segment": "32"
+   },
+   {
+    "text": "নাম।",
+    "start": 96.807,
+    "end": 97.21,
+    "who": "narrator",
+    "segment": "32"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 97.85,
+  "end": 99.007,
+  "words": [
+   {
+    "text": "তানভীর",
+    "start": 97.85,
+    "end": 98.284,
+    "who": "narrator",
+    "segment": "33"
+   },
+   {
+    "text": "ফোনটা",
+    "start": 98.284,
+    "end": 98.645,
+    "who": "narrator",
+    "segment": "33"
+   },
+   {
+    "text": "দেখল।",
+    "start": 98.645,
+    "end": 99.007,
+    "who": "narrator",
+    "segment": "33"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 99.007,
+  "end": 100.453,
+  "words": [
+   {
+    "text": "তারপর",
+    "start": 99.007,
+    "end": 99.368,
+    "who": "narrator",
+    "segment": "33"
+   },
+   {
+    "text": "ব্যাগ",
+    "start": 99.368,
+    "end": 99.73,
+    "who": "narrator",
+    "segment": "33"
+   },
+   {
+    "text": "থেকে",
+    "start": 99.73,
+    "end": 100.019,
+    "who": "narrator",
+    "segment": "33"
+   },
+   {
+    "text": "চায়ের",
+    "start": 100.019,
+    "end": 100.453,
+    "who": "narrator",
+    "segment": "33"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 100.453,
+  "end": 101.465,
+  "words": [
+   {
+    "text": "মগটা",
+    "start": 100.453,
+    "end": 100.742,
+    "who": "narrator",
+    "segment": "33"
+   },
+   {
+    "text": "বের",
+    "start": 100.742,
+    "end": 100.959,
+    "who": "narrator",
+    "segment": "33"
+   },
+   {
+    "text": "করে",
+    "start": 100.959,
+    "end": 101.176,
+    "who": "narrator",
+    "segment": "33"
+   },
+   {
+    "text": "আবার",
+    "start": 101.176,
+    "end": 101.465,
+    "who": "narrator",
+    "segment": "33"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 101.465,
+  "end": 102.51,
+  "words": [
+   {
+    "text": "টেবিলে",
+    "start": 101.465,
+    "end": 101.899,
+    "who": "narrator",
+    "segment": "33"
+   },
+   {
+    "text": "রাখল।",
+    "start": 101.899,
+    "end": 102.26,
+    "who": "narrator",
+    "segment": "33"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 103.0,
+  "end": 104.009,
+  "words": [
+   {
+    "text": "সন্ধ্যায়",
+    "start": 103.0,
+    "end": 103.504,
+    "who": "narrator",
+    "segment": "34"
+   },
+   {
+    "text": "করিম",
+    "start": 103.504,
+    "end": 103.729,
+    "who": "narrator",
+    "segment": "34"
+   },
+   {
+    "text": "চাচার",
+    "start": 103.729,
+    "end": 104.009,
+    "who": "narrator",
+    "segment": "34"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 104.009,
+  "end": 105.017,
+  "words": [
+   {
+    "text": "দোকানে",
+    "start": 104.009,
+    "end": 104.345,
+    "who": "narrator",
+    "segment": "34"
+   },
+   {
+    "text": "সাজিদ",
+    "start": 104.345,
+    "end": 104.625,
+    "who": "narrator",
+    "segment": "34"
+   },
+   {
+    "text": "আগে",
+    "start": 104.625,
+    "end": 104.793,
+    "who": "narrator",
+    "segment": "34"
+   },
+   {
+    "text": "টাকা",
+    "start": 104.793,
+    "end": 105.017,
+    "who": "narrator",
+    "segment": "34"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 105.017,
+  "end": 105.94,
+  "words": [
+   {
+    "text": "বাড়িয়ে",
+    "start": 105.017,
+    "end": 105.466,
+    "who": "narrator",
+    "segment": "34"
+   },
+   {
+    "text": "দিল।",
+    "start": 105.466,
+    "end": 105.69,
+    "who": "narrator",
+    "segment": "34"
+   }
+  ]
+ },
+ {
+  "who": "sajid",
+  "start": 106.23,
+  "end": 108.1,
+  "words": [
+   {
+    "text": "চাচা,",
+    "start": 106.23,
+    "end": 106.667,
+    "who": "sajid",
+    "segment": "35"
+   },
+   {
+    "text": "সবার",
+    "start": 107.0,
+    "end": 107.309,
+    "who": "sajid",
+    "segment": "35"
+   },
+   {
+    "text": "চা",
+    "start": 107.309,
+    "end": 107.464,
+    "who": "sajid",
+    "segment": "35"
+   },
+   {
+    "text": "আমার।",
+    "start": 107.464,
+    "end": 107.85,
+    "who": "sajid",
+    "segment": "35"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 108.62,
+  "end": 109.12,
+  "words": [
+   {
+    "text": "চাচা",
+    "start": 108.62,
+    "end": 108.842,
+    "who": "narrator",
+    "segment": "36"
+   },
+   {
+    "text": "নোটটা",
+    "start": 108.842,
+    "end": 109.12,
+    "who": "narrator",
+    "segment": "36"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 109.12,
+  "end": 110.37,
+  "words": [
+   {
+    "text": "উল্টেপাল্টে",
+    "start": 109.12,
+    "end": 109.731,
+    "who": "narrator",
+    "segment": "36"
+   },
+   {
+    "text": "দেখলেন।",
+    "start": 109.731,
+    "end": 110.12,
+    "who": "narrator",
+    "segment": "36"
+   }
+  ]
+ },
+ {
+  "who": "karim",
+  "start": 110.75,
+  "end": 112.117,
+  "words": [
+   {
+    "text": "তুই",
+    "start": 110.75,
+    "end": 110.936,
+    "who": "karim",
+    "segment": "37"
+   },
+   {
+    "text": "আগে",
+    "start": 110.936,
+    "end": 111.122,
+    "who": "karim",
+    "segment": "37"
+   },
+   {
+    "text": "টাকা",
+    "start": 111.122,
+    "end": 111.37,
+    "who": "karim",
+    "segment": "37"
+   },
+   {
+    "text": "দিচ্ছিস?",
+    "start": 111.37,
+    "end": 111.867,
+    "who": "karim",
+    "segment": "37"
+   }
+  ]
+ },
+ {
+  "who": "karim",
+  "start": 112.267,
+  "end": 113.38,
+  "words": [
+   {
+    "text": "শরীর",
+    "start": 112.267,
+    "end": 112.532,
+    "who": "karim",
+    "segment": "37"
+   },
+   {
+    "text": "ঠিক",
+    "start": 112.532,
+    "end": 112.732,
+    "who": "karim",
+    "segment": "37"
+   },
+   {
+    "text": "আছে",
+    "start": 112.732,
+    "end": 112.931,
+    "who": "karim",
+    "segment": "37"
+   },
+   {
+    "text": "তো?",
+    "start": 112.931,
+    "end": 113.13,
+    "who": "karim",
+    "segment": "37"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 113.82,
+  "end": 115.087,
+  "words": [
+   {
+    "text": "তানভীর",
+    "start": 113.82,
+    "end": 114.295,
+    "who": "narrator",
+    "segment": "38"
+   },
+   {
+    "text": "চায়ে",
+    "start": 114.295,
+    "end": 114.691,
+    "who": "narrator",
+    "segment": "38"
+   },
+   {
+    "text": "চুমুক",
+    "start": 114.691,
+    "end": 115.087,
+    "who": "narrator",
+    "segment": "38"
+   }
+  ]
+ },
+ {
+  "who": "narrator",
+  "start": 115.087,
+  "end": 115.8,
+  "words": [
+   {
+    "text": "দিয়ে",
+    "start": 115.087,
+    "end": 115.483,
+    "who": "narrator",
+    "segment": "38"
+   },
+   {
+    "text": "বলল,",
+    "start": 115.483,
+    "end": 115.8,
+    "who": "narrator",
+    "segment": "38"
+   }
+  ]
+ },
+ {
+  "who": "tanvir",
+  "start": 115.8,
+  "end": 117.561,
+  "words": [
+   {
+    "text": "ভাই,",
+    "start": 115.8,
+    "end": 116.233,
+    "who": "tanvir",
+    "segment": "39"
+   },
+   {
+    "text": "গরুটা",
+    "start": 116.733,
+    "end": 117.078,
+    "who": "tanvir",
+    "segment": "39"
+   },
+   {
+    "text": "কি",
+    "start": 117.078,
+    "end": 117.216,
+    "who": "tanvir",
+    "segment": "39"
+   },
+   {
+    "text": "তাহলে",
+    "start": 117.216,
+    "end": 117.561,
+    "who": "tanvir",
+    "segment": "39"
+   }
+  ]
+ },
+ {
+  "who": "tanvir",
+  "start": 117.561,
+  "end": 118.4,
+  "words": [
+   {
+    "text": "কেউই",
+    "start": 117.561,
+    "end": 117.837,
+    "who": "tanvir",
+    "segment": "39"
+   },
+   {
+    "text": "পাবে",
+    "start": 117.837,
+    "end": 118.113,
+    "who": "tanvir",
+    "segment": "39"
+   },
+   {
+    "text": "না?",
+    "start": 118.113,
+    "end": 118.32,
+    "who": "tanvir",
+    "segment": "39"
+   }
+  ]
+ }
+]

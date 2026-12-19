@@ -7,11 +7,23 @@
   "voiceSha256": "ef832635240726bfe8d7daf2102aacc8cbb5564dbaa4f4830e8cc14642039d5a",
   "sourceDurationSeconds": 118.32,
   "voiceEdits": [],
-  "status": "waiting_for_artwork",
+  "status": "waiting_for_user_review",
   "creativeApproval": "pending",
   "fullListeningReview": "pending",
   "publication": "not_authorized",
   "notes": [
     "Local speech recognition followed the full script in order, except 2.8-9.1s, which it could not read. This is not a listening approval."
-  ]
+  ],
+  "frames": 3618,
+  "artwork": "Tanvir atlas supplied by user 2026-12-18; other cast restored by manifest hash",
+  "reviewVersion": 1,
+  "reviewFile": "work/jiboner-odbhut-golpo/episode-07/episode-07-review-v1.mp4",
+  "technicalCheck": {
+    "size": "540x960",
+    "fps": 30,
+    "frames": 3618,
+    "seconds": 120.6,
+    "lufs": -16.03,
+    "truePeakDb": -1.55
+  }
 }

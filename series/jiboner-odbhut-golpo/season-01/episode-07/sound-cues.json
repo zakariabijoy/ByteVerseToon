@@ -1,0 +1,275 @@
+{
+ "origin": "original_local_synthesis",
+ "cues": [
+  {
+   "at": 0.05,
+   "type": "impact"
+  },
+  {
+   "at": 3.6,
+   "type": "impact"
+  },
+  {
+   "at": 8.4,
+   "type": "riser"
+  },
+  {
+   "at": 9.45,
+   "type": "impact"
+  },
+  {
+   "at": 12.3,
+   "type": "send"
+  },
+  {
+   "at": 12.55,
+   "type": "message"
+  },
+  {
+   "at": 12.65,
+   "type": "message"
+  },
+  {
+   "at": 12.75,
+   "type": "message"
+  },
+  {
+   "at": 12.85,
+   "type": "message"
+  },
+  {
+   "at": 12.95,
+   "type": "message"
+  },
+  {
+   "at": 13.05,
+   "type": "message"
+  },
+  {
+   "at": 13.15,
+   "type": "message"
+  },
+  {
+   "at": 13.25,
+   "type": "message"
+  },
+  {
+   "at": 13.35,
+   "type": "message"
+  },
+  {
+   "at": 13.45,
+   "type": "message"
+  },
+  {
+   "at": 13.55,
+   "type": "message"
+  },
+  {
+   "at": 13.65,
+   "type": "message"
+  },
+  {
+   "at": 13.75,
+   "type": "message"
+  },
+  {
+   "at": 13.85,
+   "type": "message"
+  },
+  {
+   "at": 13.95,
+   "type": "message"
+  },
+  {
+   "at": 14.05,
+   "type": "message"
+  },
+  {
+   "at": 14.15,
+   "type": "message"
+  },
+  {
+   "at": 14.25,
+   "type": "message"
+  },
+  {
+   "at": 14.35,
+   "type": "message"
+  },
+  {
+   "at": 14.45,
+   "type": "message"
+  },
+  {
+   "at": 14.55,
+   "type": "message"
+  },
+  {
+   "at": 14.65,
+   "type": "message"
+  },
+  {
+   "at": 14.75,
+   "type": "message"
+  },
+  {
+   "at": 14.85,
+   "type": "message"
+  },
+  {
+   "at": 14.95,
+   "type": "message"
+  },
+  {
+   "at": 15.05,
+   "type": "message"
+  },
+  {
+   "at": 15.6,
+   "type": "message"
+  },
+  {
+   "at": 18.75,
+   "type": "impact"
+  },
+  {
+   "at": 23.0,
+   "type": "message"
+  },
+  {
+   "at": 24.2,
+   "type": "message"
+  },
+  {
+   "at": 25.5,
+   "type": "message"
+  },
+  {
+   "at": 32.35,
+   "type": "impact"
+  },
+  {
+   "at": 46.0,
+   "type": "riser"
+  },
+  {
+   "at": 46.55,
+   "type": "impact"
+  },
+  {
+   "at": 47.9,
+   "type": "clock_tick"
+  },
+  {
+   "at": 48.4,
+   "type": "clock_tick"
+  },
+  {
+   "at": 48.9,
+   "type": "clock_tick"
+  },
+  {
+   "at": 49.4,
+   "type": "clock_tick"
+  },
+  {
+   "at": 50.75,
+   "type": "impact"
+  },
+  {
+   "at": 52.9,
+   "type": "riser"
+  },
+  {
+   "at": 56.55,
+   "type": "impact"
+  },
+  {
+   "at": 58.15,
+   "type": "clock_tick"
+  },
+  {
+   "at": 58.65,
+   "type": "clock_tick"
+  },
+  {
+   "at": 59.15,
+   "type": "clock_tick"
+  },
+  {
+   "at": 59.65,
+   "type": "clock_tick"
+  },
+  {
+   "at": 60.0,
+   "type": "heartbeat"
+  },
+  {
+   "at": 60.55,
+   "type": "door"
+  },
+  {
+   "at": 60.82,
+   "type": "heartbeat"
+  },
+  {
+   "at": 61.64,
+   "type": "heartbeat"
+  },
+  {
+   "at": 62.46,
+   "type": "heartbeat"
+  },
+  {
+   "at": 63.28,
+   "type": "heartbeat"
+  },
+  {
+   "at": 64.1,
+   "type": "heartbeat"
+  },
+  {
+   "at": 65.55,
+   "type": "glasses_on_desk"
+  },
+  {
+   "at": 72.5,
+   "type": "impact"
+  },
+  {
+   "at": 79.9,
+   "type": "riser"
+  },
+  {
+   "at": 80.9,
+   "type": "impact"
+  },
+  {
+   "at": 92.5,
+   "type": "typing"
+  },
+  {
+   "at": 95.9,
+   "type": "message"
+  },
+  {
+   "at": 101.2,
+   "type": "mug_on_desk"
+  },
+  {
+   "at": 108.55,
+   "type": "banknote"
+  },
+  {
+   "at": 109.4,
+   "type": "banknote"
+  },
+  {
+   "at": 118.75,
+   "type": "cow"
+  }
+ ],
+ "fullListeningReview": "pending",
+ "voiceEdits": "none"
+}
