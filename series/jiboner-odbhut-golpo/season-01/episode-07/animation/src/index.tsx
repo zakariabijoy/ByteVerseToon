@@ -1,5 +1,6 @@
 import React from "react";
-import { AbsoluteFill, Audio, Composition, registerRoot, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, Composition, registerRoot, Still, staticFile, useCurrentFrame } from "remotion";
+import { Cover } from "./Cover";
 import { shots } from "./Shots";
 import { Branding } from "./Visuals";
 import { Captions } from "./Captions";
@@ -20,5 +21,8 @@ const Episode = () => {
   );
 };
 registerRoot(() => (
-  <Composition id="Episode07" component={Episode} width={1080} height={1920} fps={30} durationInFrames={config.frames} />
+  <>
+    <Composition id="Episode07" component={Episode} width={1080} height={1920} fps={30} durationInFrames={config.frames} />
+    <Still id="Episode07Cover" component={Cover} width={1080} height={1920} />
+  </>
 ));

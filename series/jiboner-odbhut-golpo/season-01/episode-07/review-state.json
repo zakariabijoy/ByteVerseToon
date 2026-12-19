@@ -7,10 +7,10 @@
   "voiceSha256": "ef832635240726bfe8d7daf2102aacc8cbb5564dbaa4f4830e8cc14642039d5a",
   "sourceDurationSeconds": 118.32,
   "voiceEdits": [],
-  "status": "waiting_for_user_review",
-  "creativeApproval": "pending",
+  "status": "approved_not_published",
+  "creativeApproval": "approved_by_user_2026-12-20 (review v1, \"all ok\")",
   "fullListeningReview": "pending",
-  "publication": "not_authorized",
+  "publication": "not_published",
   "notes": [
     "Local speech recognition followed the full script in order, except 2.8-9.1s, which it could not read. This is not a listening approval."
   ],
@@ -25,5 +25,9 @@
     "seconds": 120.6,
     "lufs": -16.03,
     "truePeakDb": -1.55
-  }
+  },
+  "finalDelivery": "1080x1920_30fps_3618frames",
+  "finalFile": "work/jiboner-odbhut-golpo/episode-07/episode-07-final-1080x1920.mp4",
+  "finalSha256": "813576c956fe2fffa4bdad55e47b83b18ff25d6f39102eb3b7efe70bfc507c17",
+  "coverSha256": "d63f8b245642733cce2bc12fa469c6ef47546cd2c1866a94ab9ddbe28a8a7bf4"
 }

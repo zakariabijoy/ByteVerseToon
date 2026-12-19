@@ -1,4 +1,4 @@
-// node scripts/review.cjs stills <out-dir> <frames>  |  video <out-dir> [scale]
+// node scripts/review.cjs stills <out-dir> <frames>  |  video <out-dir> [scale]  |  cover <out-dir>
 // BVT_CHROME may name a local headless browser.
 const fs = require("node:fs"), path = require("node:path");
 require("./loopback-only.cjs");
@@ -14,7 +14,10 @@ const { openBrowser, selectComposition, renderStill, renderMedia } = require("@r
   try {
     const composition = await selectComposition({ serveUrl, id: "Episode07", puppeteerInstance: browser, browserExecutable });
     const common = { serveUrl, composition, puppeteerInstance: browser, browserExecutable };
-    if (mode === "stills") {
+    if (mode === "cover") {
+      const cover = await selectComposition({ serveUrl, id: "Episode07Cover", puppeteerInstance: browser, browserExecutable });
+      await renderStill({ ...common, composition: cover, frame: 0, output: path.join(target, "cover.png"), overwrite: true });
+    } else if (mode === "stills") {
       for (const frame of arg.split(",").map(Number))
         await renderStill({ ...common, frame, scale: 0.34, output: path.join(target, `f${String(frame).padStart(4, "0")}.png`), overwrite: true });
     } else {
