@@ -1,0 +1,54 @@
+<!doctype html><html><head><meta charset="utf-8"></head><body style="margin:0"><canvas id=c width=1080 height=1920></canvas>
+<script src="lib.js"></script><script>window.FILM={W:1080,H:1920,dur:11.3};
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');const W=1080,H=1920;let IM={},CAPS,L={};
+function text(s,x,y,size,color,font='Anek',weight=800,align='center'){ctx.font=`${weight} ${size}px ${font}`;ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillStyle=color;ctx.fillText(s,x,y);}
+function panel(img,i,blur=0,grade=true,dark=0,fade=0){const c=document.createElement('canvas');c.width=543*2;c.height=724*2;const g=c.getContext('2d');g.imageSmoothingQuality='high';
+ g.filter=(blur?`blur(${blur}px) `:'')+(grade?'saturate(1.08) sepia(0.14) contrast(1.06) brightness(1.02)':'')+(dark?` brightness(${1-dark})`:'');g.drawImage(img,i*543,0,543,724,0,0,c.width,c.height);
+ if(grade){g.filter='none';g.globalCompositeOperation='source-atop';g.fillStyle='rgba(255,170,90,0.07)';g.fillRect(0,0,c.width,c.height);}if(fade){g.globalCompositeOperation='destination-out';const gr=g.createLinearGradient(0,c.height*(1-fade),0,c.height);gr.addColorStop(0,'rgba(0,0,0,0)');gr.addColorStop(1,'rgba(0,0,0,1)');g.fillStyle=gr;g.fillRect(0,0,c.width,c.height);}return c;}
+// draw layer: canvas, center x,y in frame space, height h ; with camera {x,y,z} and depth d
+let CAM;function layer(c,cx,cy,h,d){const z=1+(CAM.z-1)*d;const w=h*c.width/c.height;ctx.save();ctx.translate(W/2,H/2);ctx.scale(z,z);ctx.translate(-W/2-CAM.x*d,-H/2-CAM.y*d);ctx.drawImage(c,cx-w/2,cy-h/2,w,h);ctx.restore();}
+const SHOTS=[
+ {a:0,b:3.45,cam:t=>({x:lerp(-30,15,eIO(prog(t,0,3.45))),y:lerp(0,-30,prog(t,0,3.45)),z:lerp(1.0,1.08,eIO(prog(t,0,3.45)))}),draw(){layer(L.bgOffice,W/2,H*0.42,H*1.08,0.35);layer(L.rafi0,250,1290,1360,1.0);layer(L.sajid1,805,1250,1440,1.0);}},
+ {a:3.45,b:5.65,cam:t=>{const p=prog(t,4.58,4.75);return{x:0,y:lerp(-40,-120,eOut(p)),z:lerp(1.05,1.12,prog(t,3.45,4.58))+0.2*eOut(p)+0.03*prog(t,4.75,5.65)}},draw(){layer(L.bgOfficeBlur,W/2,H*0.42,H*1.1,0.3);layer(L.rafi2,W/2+20,1180,1750,1.0);}},
+ {a:5.65,b:9.42,cam:t=>({x:lerp(-90,60,eIO(prog(t,5.65,9.42))),y:0,z:lerp(1.0,1.12,eIO(prog(t,5.65,9.42)))}),draw(t){layer(L.bgHall,W/2,H*0.42,H*1.1,0.4);layer(L.tanvir0,700,1080,1240,0.75);
+   // glass panel with reflections between tanvir and camera
+   ctx.save();const gx=-CAM.x*0.9;ctx.globalAlpha=0.18;const g=ctx.createLinearGradient(0,0,W,H);g.addColorStop(0,'rgba(200,230,255,0.0)');g.addColorStop(0.5,'rgba(220,240,255,0.9)');g.addColorStop(1,'rgba(200,230,255,0.0)');ctx.fillStyle=g;for(const o of[0,260,420]){ctx.beginPath();ctx.moveTo(gx+o+300,0);ctx.lineTo(gx+o+380,0);ctx.lineTo(gx+o-100,H);ctx.lineTo(gx+o-180,H);ctx.fill();}ctx.restore();
+   ctx.strokeStyle='rgba(30,40,50,.6)';ctx.lineWidth=14;ctx.beginPath();ctx.moveTo(470-CAM.x*0.9,0);ctx.lineTo(470-CAM.x*0.9,H);ctx.stroke();
+   layer(L.rafi3fg,90,1250,2100,1.35);}},
+ {a:9.42,b:12,cam:t=>({x:0,y:lerp(-60,-110,prog(t,9.42,11.3)),z:lerp(1.05,1.15,eOut(prog(t,9.42,11.3)))}),draw(){layer(L.bgHallBlur,W/2,H*0.42,H*1.1,0.3);layer(L.tanvir2,W/2,1170,1700,1.0);}},
+];
+function drawShot(s,t){CAM=s.cam(t);s.draw(t);}
+const SPK={sajid:['সাজিদ','#8fb4ff'],rafi:['রাফি','#7fd6ff'],narrator:null};
+function captions(t){const p=CAPS.find(p=>t>=p.start&&t<p.end);if(!p)return;const ws=p.words;const size=78;ctx.font=`800 ${size}px Anek`;const sp=22;const wd=ws.map(w=>ctx.measureText(w.text).width);const tot=wd.reduce((a,b)=>a+b)+sp*(ws.length-1);const y=1250;
+ const spk=SPK[p.who];if(spk){const k=eBack(prog(t,p.start,p.start+0.25));ctx.save();ctx.translate(W/2-tot/2,y-82);ctx.scale(k,k);ctx.font='800 40px Anek';const nw=ctx.measureText(spk[0]).width;rr(-6,-28,nw+36,56,28);ctx.fillStyle=spk[1];ctx.fill();text(spk[0],12+nw/2,2,40,'#071a33','Anek',800);ctx.restore();}
+ let x=W/2-tot/2;ws.forEach((w,i)=>{const on=t>=w.start-0.04;const nxt=ws[i+1]?ws[i+1].start:p.end;const active=on&&t<nxt;const k=prog(t,w.start-0.04,w.start+0.14);ctx.save();ctx.translate(x+wd[i]/2,y);const s=on?lerp(0.8,1,eBack(k))*(active?1.06:1):0.9;ctx.scale(s,s);ctx.globalAlpha=on?1:0.45;
+  ctx.font=`800 ${size}px Anek`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineJoin='round';ctx.lineWidth=16;ctx.strokeStyle='#0a1a33';ctx.strokeText(w.text,0,4);
+  if(active){ctx.shadowColor='rgba(255,210,63,.8)';ctx.shadowBlur=24;}text(w.text,0,4,size,active?C.yellow:'#ffffff','Anek',800);ctx.shadowBlur=0;ctx.restore();x+=wd[i]+sp;});}
+function lowerThird(t){const k=prog(t,9.55,9.9);if(k<=0)return;const out=prog(t,11.0,11.3);ctx.save();ctx.globalAlpha=1-out;const x0=70,y0=330;const wk=eOut(k);
+ ctx.fillStyle='#6f8f3a';rr(x0,y0,520*wk,120,18);ctx.fill();ctx.fillStyle='#ffd23f';ctx.fillRect(x0,y0,14,120);
+ if(k>0.4){const kk=eOut(prog(k,0.4,1));ctx.globalAlpha=(1-out)*kk;text('তানভীর',x0+40,y0+44,58,'#fff','Anek',800,'left');text('আজ অফিসে শেষ দিন',x0+40,y0+94,34,'#f1f7d8','Anek',600,'left');}ctx.restore();}
+function header(){ctx.save();ctx.globalAlpha=0.95;ctx.font='800 34px Anek';ctx.textAlign='left';ctx.textBaseline='middle';ctx.lineWidth=8;ctx.strokeStyle='#0a1a33';ctx.strokeText('জীবনের অদ্ভুত গল্প',40,90);text('জীবনের ',40,90,34,'#fff','Anek',800,'left');const w=ctx.measureText('জীবনের ').width;text('অদ্ভুত',40+w,90,34,C.yellow,'Anek',800,'left');const w2=ctx.measureText('অদ্ভুত ').width;text('গল্প',40+w+w2,90,34,'#fff','Anek',800,'left');
+ ctx.textAlign='right';ctx.strokeText('পর্ব ০৭',W-40,90);text('পর্ব ০৭',W-40,90,30,'#fff','Anek',700,'right');ctx.restore();}
+function vignette(){const g=ctx.createRadialGradient(W/2,H*0.45,H*0.3,W/2,H*0.5,H*0.8);g.addColorStop(0,'rgba(10,15,30,0)');g.addColorStop(1,'rgba(10,15,30,.55)');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+ const b=ctx.createLinearGradient(0,1100,0,H);b.addColorStop(0,'rgba(8,14,30,0)');b.addColorStop(1,'rgba(8,14,30,.65)');ctx.fillStyle=b;ctx.fillRect(0,1100,W,H-1100);}
+function render(t){ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#000';ctx.fillRect(0,0,W,H);
+ const si=SHOTS.findIndex(s=>t>=s.a&&t<s.b);const s=SHOTS[si];
+ // transitions
+ if(si===1&&t<s.a+0.28){ // whip pan from shot0 to shot1
+   const k=eIO(prog(t,s.a,s.a+0.28));ctx.save();ctx.filter=`blur(${18*Math.sin(k*Math.PI)}px)`;ctx.save();ctx.translate(-k*W,0);drawShot(SHOTS[0],t);ctx.restore();ctx.save();ctx.translate(W-k*W,0);drawShot(s,t);ctx.restore();ctx.restore();ctx.filter='none';
+ } else if(si===2&&t<s.a+0.45){ // light-leak wipe
+   const k=prog(t,s.a,s.a+0.45);drawShot(k<0.5?SHOTS[1]:s,t);const x=lerp(-700,W+700,eIO(k));const g=ctx.createLinearGradient(x-450,0,x+450,0);g.addColorStop(0,'rgba(255,190,120,0)');g.addColorStop(0.5,'rgba(255,236,200,1)');g.addColorStop(1,'rgba(255,190,120,0)');ctx.save();ctx.globalCompositeOperation='screen';ctx.fillStyle=g;ctx.fillRect(0,0,W,H);ctx.restore();
+ } else if(si===3&&t<s.a+0.3){ // zoom-blur punch in
+   const k=prog(t,s.a,s.a+0.3);ctx.save();ctx.filter=`blur(${14*(1-k)}px)`;ctx.translate(W/2,H*0.45);ctx.scale(1+0.5*(1-eOut(k)),1+0.5*(1-eOut(k)));ctx.translate(-W/2,-H*0.45);drawShot(s,t);ctx.restore();ctx.filter='none';ctx.fillStyle=`rgba(255,255,255,${0.5*(1-k)})`;ctx.fillRect(0,0,W,H);
+ } else drawShot(s,t);
+ // freeze flash at "থমকে"
+ {const k=prog(t,4.58,5.1);if(k>0&&k<1){ctx.fillStyle=`rgba(255,255,255,${0.35*(1-eOut(k))})`;ctx.fillRect(0,0,W,H);}}
+ vignette();header();lowerThird(t);captions(t);
+ const fi=1-prog(t,0,0.35);if(fi>0){ctx.fillStyle=`rgba(0,0,0,${fi})`;ctx.fillRect(0,0,W,H);}
+ const fo=prog(t,10.8,11.3);if(fo>0){ctx.fillStyle=`rgba(0,0,0,${fo})`;ctx.fillRect(0,0,W,H);}
+}
+(async()=>{await loadFonts();for(const n of['backgrounds','rafi','sajid','tanvir'])IM[n]=await loadImg('assets/'+n+'.png');
+ L.bgOffice=panel(IM.backgrounds,0,1);L.bgOfficeBlur=panel(IM.backgrounds,0,7);L.bgHall=panel(IM.backgrounds,2,1.5);L.bgHallBlur=panel(IM.backgrounds,2,8);
+ L.rafi0=panel(IM.rafi,0);L.sajid1=panel(IM.sajid,1);L.rafi2=panel(IM.rafi,2);L.tanvir0=panel(IM.tanvir,0,0.6,true,0,0.28);L.rafi3fg=panel(IM.rafi,3,5,true,0.45);L.tanvir2=panel(IM.tanvir,2);
+ CAPS=await (await fetch('data/story-ep07-captions.json')).json();window.READY=true;})();
+</script></body></html>

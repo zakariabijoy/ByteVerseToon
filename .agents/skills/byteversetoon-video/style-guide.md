@@ -39,6 +39,9 @@ These numbers live in `SHORTS` in `templates/tech-explainer/kit/lib.js`, in `pro
 
 - Something meaningful changes every 2 to 4 seconds: a cut, a push-in, a state change, a label popping in. Idle blinking, bobbing or a slow zoom on a static frame does not count.
 - Animate the mechanism the narration describes, at the moment it is said.
+- Camera: keyframed push-ins and pans that follow the subject (packet, ledger row, speaking face), parallax between background and cast layers, light shake only on impact beats. Transitions are a whip-pan, a light-leak wipe or a zoom punch (0.3 to 0.45 s), each with a whoosh. Patterns and timings: `templates/visual-upgrades/README.md`.
+- Captions may be word-synced: the spoken word gets the accent box with a small pop, upcoming words of the same group wait dimmed. Still a hard cut between groups.
+- Thumbnails come from the one `thumbnail(cfg)` layout in `templates/visual-upgrades/thumbnail.html`: series tag + episode pill, 2-line headline with one highlighted word, hero on the right, one sticker, avatar + wordmark.
 
 ### Colour
 

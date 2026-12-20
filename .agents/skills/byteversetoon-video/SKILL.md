@@ -53,6 +53,7 @@ Details and numbers are in [style-guide.md](style-guide.md). The short version:
    - Tech / System Design: copy `templates/tech-explainer/kit/` (canvas kit + runner), then add the episode `kit.js` and `film-*.js`. See its README.
    - Remotion / Three.js scenes: `templates/remotion-three` and the `bvt-remotion-animation` / `bvt-three-visualization` skills.
    - Storytelling: the series Remotion project; see [storytelling-series.md](storytelling-series.md).
+   - Visual upgrades (approved 2026-12-20): `templates/visual-upgrades/` shows the animated system diagram with camera keyframes, word-synced kinetic Bangla captions, parallax camera moves with whip-pan / light-leak / zoom-punch transitions for storytelling, SFX mixing, and the shared thumbnail template. Reuse its patterns in every new episode; see its README.
 4. **Self-check before showing the user:** `node run.cjs <film> audit 0.5` (text out of frame, overlaps, small text, Shorts UI zone), `stills ... --safe` for Shorts, and a phone-size contact sheet.
 5. **Preview approval (user requirement).** Show an animated preview with the real narration and captions. Wait for explicit approval of the current version before the final render. For a batch, every episode needs approval. The user can waive this for a job.
 6. **Final render and checks.** Run `templates/python/probe_video.py` (full decode) and `templates/python/visual_qa.py` (export settings, Shorts UI zone, dead stage, contact sheet). Fix warnings or tell the user why they stay.

@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset="utf-8"></head><body style="margin:0"><canvas id=c width=1920 height=1080></canvas>
+<script src="lib.js"></script><script>window.FILM={W:1920,H:1080,dur:0};
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');const W=1920,H=1080;let IM={};
+function text(s,x,y,size,color,font='Anek',weight=800,align='center'){ctx.font=`${weight} ${size}px ${font}`;ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillStyle=color;ctx.fillText(s,x,y);}
+function glow(c,b){ctx.shadowColor=c;ctx.shadowBlur=b;}function noglow(){ctx.shadowBlur=0;ctx.shadowOffsetX=0;ctx.shadowOffsetY=0;}
+// ---------- THE TEMPLATE: same layout for every series ----------
+// cfg: {bg(ctx), hero(ctx), lines:[[word,...],...], hi:'word', accent, tag, ep, ink}
+function thumbnail(cfg){
+ ctx.setTransform(1,0,0,1,0,0);cfg.bg();
+ // left legibility shade
+ const sh=ctx.createLinearGradient(0,0,W*0.62,0);sh.addColorStop(0,'rgba(5,10,25,.72)');sh.addColorStop(1,'rgba(5,10,25,0)');ctx.fillStyle=sh;ctx.fillRect(0,0,W,H);
+ cfg.hero();
+ // headline: 2 lines, max 4 words total, auto-fit to 1040px
+ const maxW=1000;let size=230;ctx.font=`900 ${size}px Anek`;
+ for(const ln of cfg.lines){const w=ctx.measureText(ln.join(' ')).width;if(w>maxW)size=Math.min(size,Math.floor(230*maxW/w));}
+ const lh=size*1.05;const y0=H/2-(cfg.lines.length-1)*lh/2+20;
+ cfg.lines.forEach((ln,li)=>{let x=90;const y=y0+li*lh;ctx.font=`900 ${size}px Anek`;
+  ln.forEach(w=>{const ww=ctx.measureText(w).width;ctx.save();ctx.translate(x+ww/2,y);
+   if(w===cfg.hi){ctx.rotate(-0.035);glow('rgba(0,0,0,.5)',30);ctx.shadowOffsetY=12;ctx.fillStyle=cfg.accent;rr(-ww/2-24,-size*0.52,ww+48,size*1.02,26);ctx.fill();noglow();ctx.lineWidth=10;ctx.strokeStyle='#fff';ctx.stroke();text(w,0,6,size,cfg.ink,'Anek',900);}
+   else{ctx.lineJoin='round';ctx.lineWidth=26;ctx.strokeStyle='#071022';ctx.font=`900 ${size}px Anek`;ctx.textAlign='center';ctx.textBaseline='middle';glow('rgba(0,0,0,.6)',30);ctx.shadowOffsetY=10;ctx.strokeText(w,0,6);noglow();text(w,0,6,size,'#ffffff','Anek',900);}
+   ctx.restore();x+=ww+size*0.22;});});
+ // series tag + episode
+ ctx.font='800 46px Anek';const tw=ctx.measureText(cfg.tag).width;rr(70,60,tw+60,84,42);ctx.fillStyle=cfg.accent;ctx.fill();text(cfg.tag,100+tw/2,104,46,cfg.ink,'Anek',800);
+ if(cfg.ep){ctx.font='800 46px Anek';const ew=ctx.measureText(cfg.ep).width;rr(70+tw+80,60,ew+60,84,42);ctx.fillStyle='rgba(7,16,34,.85)';ctx.fill();ctx.lineWidth=4;ctx.strokeStyle=cfg.accent;ctx.stroke();text(cfg.ep,70+tw+110+ew/2,104,46,'#fff','Anek',800);}
+ // brand
+ ctx.save();ctx.beginPath();ctx.arc(120,H-95,46,0,7);ctx.clip();ctx.drawImage(IM.logo,74,H-141,92,92);ctx.restore();ctx.lineWidth=5;ctx.strokeStyle='#fff';ctx.beginPath();ctx.arc(120,H-95,46,0,7);ctx.stroke();
+ ctx.lineWidth=8;ctx.strokeStyle='#071022';ctx.font='800 44px Inter';ctx.textAlign='left';ctx.strokeText('ByteVerseToon',186,H-93);text('ByteVerseToon',186,H-93,44,'#fff','Inter',800,'left');
+}
+// ---------- helpers for heroes ----------
+function cut(img,i,x,y,h,rim){const w=h*543/724;ctx.save();if(rim){glow(rim,40);}ctx.drawImage(img,i*543,0,543,724,x-w/2,y-h/2,w,h);ctx.restore();}
+function sticker(s,x,y,size,bg,fg,rot=0.1){ctx.save();ctx.translate(x,y);ctx.rotate(rot);ctx.font=`900 ${size}px Anek`;const w=ctx.measureText(s).width;glow('rgba(0,0,0,.5)',24);ctx.shadowOffsetY=8;rr(-w/2-30,-size*0.6,w+60,size*1.2,size*0.3);ctx.fillStyle=bg;ctx.fill();noglow();ctx.lineWidth=8;ctx.strokeStyle='#fff';ctx.stroke();text(s,0,size*0.04,size,fg,'Anek',900);ctx.restore();}
+function navyBG(accentRGB){const rg=ctx.createRadialGradient(W*0.72,H*0.45,40,W*0.6,H*0.5,W*0.8);rg.addColorStop(0,`rgba(${accentRGB},.45)`);rg.addColorStop(0.35,'#0e2c55');rg.addColorStop(1,'#040d1c');ctx.fillStyle=rg;ctx.fillRect(0,0,W,H);ctx.strokeStyle=`rgba(${accentRGB},.10)`;ctx.lineWidth=2;for(let x=0;x<W;x+=72){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke();}for(let y=0;y<H;y+=72){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke();}
+ // rays
+ ctx.save();ctx.translate(W*0.74,H*0.5);for(let i=0;i<18;i++){ctx.rotate(Math.PI*2/18);ctx.fillStyle=`rgba(${accentRGB},.05)`;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(1400,-120);ctx.lineTo(1400,120);ctx.fill();}ctx.restore();}
+function phone(x,y,s,draw){ctx.save();ctx.translate(x,y);ctx.scale(s,s);ctx.rotate(0.06);glow('rgba(47,227,255,.7)',60);rr(-170,-330,340,660,52);ctx.fillStyle='#0d2a4d';ctx.fill();noglow();ctx.lineWidth=9;ctx.strokeStyle='#9ff0ff';ctx.stroke();rr(-150,-310,300,620,38);ctx.fillStyle='#061428';ctx.fill();draw();ctx.restore();}
+const EP={
+ story:{tag:'জীবনের অদ্ভুত গল্প',ep:'পর্ব ০৭',accent:'#ffd23f',ink:'#1a1200',lines:[['সত্যি','বললে'],['শাস্তি?']],hi:'শাস্তি?',
+  bg(){ctx.filter='blur(6px) saturate(1.1) sepia(.15)';ctx.drawImage(IM.bgs,0,0,543,724,-40,-560,W+80,(W+80)*724/543);ctx.filter='none';ctx.fillStyle='rgba(255,150,60,.12)';ctx.fillRect(0,0,W,H);},
+  hero(){cut(IM.sajid,3,1260,640,1100,'rgba(255,210,63,.9)');cut(IM.rafi,3,1690,620,1180,'rgba(255,210,63,.9)');sticker('কাউকে বলিস না!',1380,190,58,'#ff4d5e','#fff',-0.06);}},
+ sd:{tag:'সিস্টেম ডিজাইন',ep:'পর্ব ৭',accent:'#c6ff3d',ink:'#071022',lines:[['টাকা','কাটল'],['২','বার?']],hi:'বার?',
+  bg(){navyBG('47,227,255');},
+  hero(){phone(1570,560,1.2,()=>{text('SnackDash',0,-230,52,'#2fe3ff','Inter',800);ctx.strokeStyle='#8aa';ctx.lineWidth=16;ctx.lineCap='round';for(const r of[110,72,34]){ctx.beginPath();ctx.arc(0,-10,r,-Math.PI*.78,-Math.PI*.22);ctx.stroke();}ctx.strokeStyle='#ff4d5e';ctx.lineWidth=18;ctx.beginPath();ctx.moveTo(-100,-120);ctx.lineTo(100,20);ctx.stroke();text('কানেকশন নেই',0,90,50,'#fff','Anek',800);rr(-120,170,240,90,30);ctx.fillStyle='#c6ff3d';ctx.fill();text('আবার চেষ্টা',0,218,44,'#071022','Anek',800);});
+   for(const [x,r,col,lab] of [[1265,-0.12,'#071022','কাটা হলো'],[1745,0.1,'#e0182e','আবার কাটল']]){ctx.save();ctx.translate(x,r<0?330:700);ctx.rotate(r);glow('rgba(0,0,0,.5)',30);ctx.beginPath();ctx.moveTo(-130,-170);ctx.lineTo(130,-170);ctx.lineTo(130,150);for(let i=0;i<=12;i++)ctx.lineTo(130-i*260/12,150+(i%2?18:0));ctx.closePath();ctx.fillStyle='#fdfdf7';ctx.fill();noglow();text('রসিদ',0,-120,42,'#567','Anek',700);text('৳৫০০',0,-30,86,col,'Anek',900);text(lab,0,60,40,r<0?'#2a8a2a':'#e0182e','Anek',800);ctx.restore();}
+   sticker("×২",1790,330,100,'#ff4d5e','#fff',0.08);}},
+ fc:{tag:'টেক এক্সপ্লেইনার',ep:'',accent:'#c6ff3d',ink:'#071022',lines:[['ব্যাটারি'],['নষ্ট','করে?']],hi:'নষ্ট',
+  bg(){navyBG('198,255,61');},
+  hero(){phone(1450,560,1.25,()=>{rr(-80,-170,160,300,26);ctx.lineWidth=12;ctx.strokeStyle='#fff';ctx.stroke();rr(-34,-196,68,26,8);ctx.fillStyle='#fff';ctx.fill();const g=ctx.createLinearGradient(0,120,0,-150);g.addColorStop(0,'#c6ff3d');g.addColorStop(1,'#ffd23f');rr(-62,-50,124,162,16);ctx.fillStyle=g;ctx.fill();
+     ctx.fillStyle='#071022';ctx.beginPath();ctx.moveTo(14,-30);ctx.lineTo(-30,40);ctx.lineTo(0,40);ctx.lineTo(-14,100);ctx.lineTo(32,24);ctx.lineTo(2,24);ctx.closePath();ctx.fill();
+     // worried face
+     ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(-50,200,16,0,7);ctx.arc(50,200,16,0,7);ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=8;ctx.beginPath();ctx.arc(0,265,28,1.15*Math.PI,1.85*Math.PI);ctx.stroke();ctx.fillStyle='#7fe9ff';ctx.beginPath();ctx.ellipse(86,180,10,16,0,0,7);ctx.fill();text('৯৪%',0,-250,48,'#c6ff3d','Inter',800);});
+   // charger brick
+   ctx.save();ctx.translate(1790,700);ctx.rotate(-0.08);glow('rgba(0,0,0,.5)',30);rr(-120,-150,240,300,40);ctx.fillStyle='#f4f7fb';ctx.fill();noglow();text('120W',0,-60,64,'#071022','Inter',900);ctx.fillStyle='#071022';ctx.beginPath();ctx.arc(-45,40,13,0,7);ctx.arc(45,40,13,0,7);ctx.fill();ctx.lineWidth=7;ctx.strokeStyle='#071022';ctx.beginPath();ctx.arc(0,80,28,1.1*Math.PI,1.9*Math.PI);ctx.stroke();ctx.restore();
+   ctx.strokeStyle='#f4f7fb';ctx.lineWidth=16;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(1730,850);ctx.bezierCurveTo(1700,1000,1500,1000,1500,960);ctx.stroke();
+   sticker('গরম!',1220,200,80,'#ff4d5e','#fff',-0.1);}},
+};
+function render(){thumbnail(EP[new URLSearchParams(location.search).get('ep')]);}
+(async()=>{await loadFonts();IM.logo=await loadImg('assets/byteversetoon-profile.jpg');IM.bgs=await loadImg('assets/backgrounds.png');IM.sajid=await loadImg('assets/sajid.png');IM.rafi=await loadImg('assets/rafi.png');window.READY=true;})();
+</script></body></html>
