@@ -79,11 +79,15 @@ def contact_sheet(ffmpeg, video, out, info, frames):
         vf += (f",drawbox=0:0:{tw}:{top}:red@0.18:t=fill,drawbox=0:{bot}:{tw}:{th - bot}:red@0.18:t=fill"
                f",drawbox={rx}:{ry}:{tw - rx}:{bot - ry}:red@0.18:t=fill")
     font = next((f for f in FONTS if Path(f).is_file()), None)
-    if font:  # no known font: leave the timestamps off instead of failing
-        font = font.replace(':', '\\:')
-        vf += f",drawtext=fontfile='{font}':text='%{{pts\\:hms}}':x=4:y=4:fontsize=16:fontcolor=yellow:box=1:boxcolor=black"
-    vf += f",tile={cols}x{rows}"
-    subprocess.run([ffmpeg, '-v', 'error', '-y', '-i', str(video), '-vf', vf, '-frames:v', '1', str(out)], check=True)
+    fontfile = "fontfile='" + font.replace(':', '\\:') + "':" if font else ''
+    stamp = f",drawtext={fontfile}text='%{{pts\\:hms}}':x=4:y=4:fontsize=16:fontcolor=yellow:box=1:boxcolor=black"
+    tile = f",tile={cols}x{rows}"
+    for chain in (vf + stamp + tile, vf + tile):  # drawtext can fail or crash without a usable font
+        r = subprocess.run([ffmpeg, '-v', 'error', '-y', '-i', str(video), '-vf', chain, '-frames:v', '1', str(out)],
+                           capture_output=True, text=True, encoding='utf-8', errors='replace')
+        if r.returncode == 0:
+            return
+    raise RuntimeError(f'FFmpeg could not make the contact sheet (exit {r.returncode}): {r.stderr.strip()}')
 
 
 def main():
