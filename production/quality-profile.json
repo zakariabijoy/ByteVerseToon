@@ -5,7 +5,7 @@
   "guide": "quality-standard.md",
   "defaults": {
     "style": "2D character cartoon; phone/interface motion when requested or appropriate to the brief",
-    "voice": "Kokoro af_heart",
+    "voice": "Per episode: user-supplied recording (storytelling) or ElevenLabs v3 Bangla when the user asks (tech/system design, credited as AI voice). Free fallbacks: Kokoro af_heart (English), bn-BD-NabanitaNeural (Bangla).",
     "voiceSpeed": 0.98,
     "burnedInCaptions": false,
     "captionDelivery": "Separate SRT by default; readable burned-in phrases when requested",
@@ -28,12 +28,16 @@
     "regularFormat": {
       "width": 1920,
       "height": 1080,
-      "fps": 30
+      "fps": 30,
+      "renderWidth": 2560,
+      "renderHeight": 1440,
+      "note": "Author in 1920x1080 units, render at 2560x1440 so YouTube serves its higher-quality codec"
     },
     "referenceStyleCaptions": "Burned-in short highlighted phrases plus SRT for the requested reference-style phone/interface mode",
     "interfaceSurfaceStyle": "ByteVerseToon glassmorphism",
     "preferredTechnologyShortRoute": "Approved battery revision 03 navy illustrated causal animation for technology Shorts; keep real 3D, cartoon and other modes when the brief selects them",
-    "techExplainerStyle": "Approved battery revision 03 navy illustrated causal animation, independently composed for requested regular video, Reel or Short; current brief can override"
+    "techExplainerStyle": "Approved battery revision 03 navy illustrated causal animation, independently composed for requested regular video, Reel or Short; current brief can override",
+    "voiceSpeedNote": "voiceSpeed applies to Kokoro af_heart only"
   },
   "regularStory": [
     "visible problem",
@@ -79,7 +83,7 @@
   ],
   "reviewRule": "Record evidence separately for every category. No automatic creative or listening approval from technical checks.",
   "listeningRule": "Listen through the complete final export when supported. Otherwise explicitly keep listening review pending for the user.",
-  "updatedOn": "2026-11-14",
+  "updatedOn": "2026-12-20",
   "characterInteractionRule": "Required for character scenes; mark not applicable for a phone/interface scene and review the animated mechanism instead.",
   "phoneInterfaceWorkflow": "phone-interface-workflow.md",
   "cleanupRule": "Always prepare a read-only file plan, show scope/counts/estimated savings and preserved items, ask the user, and wait for explicit approval of the current plan before any deletion. Publication or a general cleanup request does not bypass confirmation; expanded scope requires another approval.",
@@ -118,5 +122,86 @@
     "Preserve physical glass appearance and sharp text",
     "Inspect decoded scene starts, seams, phone-size frames and final held ending",
     "Keep full listening pending unless performed"
-  ]
+  ],
+  "styleGuide": "../.agents/skills/byteversetoon-video/style-guide.md",
+  "export": {
+    "video": {
+      "codec": "libx264",
+      "preset": "slow",
+      "crf": 16,
+      "tune": "animation",
+      "x264Params": "aq-mode=3",
+      "gop": 15,
+      "bFrames": 2,
+      "pixFmt": "yuv420p",
+      "color": "bt709 tv range"
+    },
+    "audio": {
+      "codec": "aac",
+      "bitrateKbps": 320,
+      "sampleRate": 48000
+    },
+    "frameInput": "PNG, or JPEG at quality 0.98 or higher",
+    "minVideoKbps": {
+      "1080x1920": 2000,
+      "1920x1080": 3500,
+      "2560x1440": 5000
+    },
+    "check": "templates/python/visual_qa.py"
+  },
+  "safeZones": {
+    "format": "1080x1920",
+    "topUiBottom": 150,
+    "titleBand": [
+      150,
+      470
+    ],
+    "stage": [
+      470,
+      1300
+    ],
+    "captionCenter": 1365,
+    "bottomUiTop": 1440,
+    "rightUi": {
+      "xFrom": 930,
+      "yFrom": 860,
+      "yTo": 1440
+    },
+    "note": "Keep in sync with SHORTS in templates/tech-explainer/kit/lib.js and SAFE in templates/python/visual_qa.py"
+  },
+  "visualRules": {
+    "minTextPx": {
+      "main1080": 36,
+      "shorts": 34
+    },
+    "heroObjectShareOfHeight": [
+      0.5,
+      0.6
+    ],
+    "changeEverySeconds": [
+      2,
+      4
+    ],
+    "maxSameLayoutShotsInARow": 3,
+    "captions": {
+      "lines": [
+        1,
+        2
+      ],
+      "wordsPerLine": [
+        4,
+        6
+      ],
+      "switch": "hard cut, no cross-fade",
+      "legibility": "panel or dark outline"
+    },
+    "thumbnail": {
+      "checkAt": "168x94",
+      "words": [
+        2,
+        4
+      ],
+      "numbersMustMatchVideo": true
+    }
+  }
 }

@@ -11,7 +11,7 @@ Machine paths belong in ignored `config/local.json`; use `BVT_WORKSPACE` for the
 local media workspace. Historical example paths identify provenance, not files
 to delete, prerequisites to recreate, or portable runtime locations.
 
-Keep ByteVerseToon branding and approved English Heart voice. Create Bangla only
+Keep ByteVerseToon branding. Use the narration the user picks per episode (see the skill's Voice section); English Heart and Nabanita remain free fallbacks. Follow the skill's style-guide.md for layout, captions, safe zones and export settings. Create Bangla only
 when requested. Keep cartoon, interface and real 3D prop modes available; adapt
 the visual mechanism to the narration. Templates demonstrate plumbing, not a
 finished episode. Never describe a technical check as full creative/listening QA.

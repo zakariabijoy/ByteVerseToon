@@ -1,10 +1,12 @@
 # ByteVerseToon production quality standard
 
+> 2026-12-20: concrete layout, caption, safe-zone and export numbers now live in `.agents/skills/byteversetoon-video/style-guide.md` and `quality-profile.json` (`export`, `safeZones`, `visualRules`). They take precedence over older wording below.
+
 Initial quality standard approved October 25, 2026; channel branding and optional phone/interface workflow updated October 29, 2026.
 
 ## Creative direction
 
-Use the preferred 2D character cartoon mode or the phone/interface motion mode suited to the brief. Keep Kokoro af_heart female English narration at speed 0.98 and free local tools. Follow brand-theme.json: navy, electric blue, cyan, lime and cool white, with the actual channel avatar. Compose regular video for 1920×1080 and Shorts independently for 1080×1920, normally 30 fps. Fit the requested duration to measured narration. Default to optional separate SRT; when on-screen captions are requested, use concise readable phrases inside the mobile-safe area. The last 67-second video does not establish a fixed duration or universal caption requirement.
+Use the preferred 2D character cartoon mode or the phone/interface motion mode suited to the brief. Use the narration the user picks for the episode (supplied recording, or ElevenLabs v3 Bangla when asked; Kokoro af_heart at 0.98 and Nabanita remain free fallbacks). Prefer free local tools. Follow brand-theme.json: navy, electric blue, cyan, lime and cool white, with the actual channel avatar. Compose regular video for 1920×1080 and Shorts independently for 1080×1920, normally 30 fps. Fit the requested duration to measured narration. Default to optional separate SRT; when on-screen captions are requested, use concise readable phrases inside the mobile-safe area. The last 67-second video does not establish a fixed duration or universal caption requirement.
 
 Read phone-interface-workflow.md for the reusable deterministic phone/interface exporter. It produces authored 2D motion with depth-inspired lighting, not rigged 3D characters.
 

@@ -1,0 +1,9 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><title>ByteVerseToon tech explainer</title><style>@font-face{font-family:Bangla;src:url('assets/fonts/NotoSansBengali.ttf');font-weight:100 900}body{margin:0;background:#111}canvas{display:block;max-width:100%}</style></head><body><canvas id="film"></canvas><script src="lib.js"></script><script src="kit.js"></script><script src="film-main.js"></script><script src="film-shorts.js"></script><script>
+window.ready = (async () => {
+  const q = new URLSearchParams(location.search), id = q.get('f') || 'main', D = await (await fetch('work/' + id + '.json')).json();
+  await Promise.all([600, 700, 750, 800, 850, 900].map(w => document.fonts.load(w + ' 40px Bangla', 'অA'))); await avatar.decode();
+  const cfg = id === 'main' ? buildMain(D) : buildShort(id, D), c = document.getElementById('film'); window.SAFE = q.get('safe') === '1'; if (q.get('stage')) cfg.stage = +q.get('stage'); if (q.get('dy')) cfg.stageDy = +q.get('dy'); if (q.get('capy') && cfg.capY !== undefined) cfg.capY = +q.get('capy');
+  cfg.scale = +q.get('scale') || cfg.scale || (cfg.W > cfg.H ? 4 / 3 : 1); c.width = Math.round(cfg.W * cfg.scale); c.height = Math.round(cfg.H * cfg.scale); window.cfg = cfg; window.render = makeFilm(cfg); render(0);
+  return { W: c.width, H: c.height, duration: cfg.duration, sfx: cfg.sfx, scenes: cfg.scenes.map(s => s[0]), titles: cfg.titles.map(s => s[0]) };
+})();
+</script></body></html>
