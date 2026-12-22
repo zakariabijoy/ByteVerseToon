@@ -16,6 +16,12 @@ Author a 1080×1920 edition in the [Studio template](../../../studio/README.md) 
 - Use the same palette as the series' main video so viewers recognise it.
 - Something meaningful changes every 2 to 4 seconds.
 
+## Style and story (see [motion-styles.md](../byteversetoon-video/motion-styles.md#shorts))
+
+- Kinetic text leads, with one or two of the other motion styles per Short.
+- The words sit on top of a full scene: a real place in the background, characters who act or react, and a small story with a payoff. Never big words or a single icon on an empty background.
+- Reuse the main video's places, characters and 3D models, recomposed for portrait.
+
 ## Checks
 
 Render stills with the safe-zone overlay (`node run.cjs s1 stills 2,12 --safe` in the tech kit), run the audit, then run `templates/python/visual_qa.py` on the portrait MP4 and check its contact sheet at phone size. Deliver the cut and local upload draft for review.

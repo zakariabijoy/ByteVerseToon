@@ -12,6 +12,10 @@ After approved story and audio arrive, measure the recording and build the story
 
 Use the selected framework and exact pinned dependencies. ByteVerseToon wordmark, real avatar and navy/blue/cyan/lime identity belong in brand elements; the story-world treatment follows the approved series style. Do not call maquettes final characters or claim listening approval from technical checks. Return the video for user review. Story approval, voiceover delivery and GitHub sync do not authorize publication.
 
+## Motion styles
+
+Camera journey leads in জীবনের অদ্ভুত গল্প. The other five styles are allowed when drawn in the series' painted look, and diagrams or 3D only when the story needs them. See [motion-styles.md](motion-styles.md).
+
 ## Cross-PC handoff
 
 Follow production/storytelling-series-workflow.md. Git carries curated authored code, lockfiles, bible, scripts and review state; recordings, avatars, exports, dependencies and credentials stay separate. Use an allowlisted media bundle and SHA-256 manifest where useful. Restore declared assets only, refuse differing existing files, verify setup and preserve original recordings. Resolve machine paths from environment/ignored local config, not another PC's absolute paths.

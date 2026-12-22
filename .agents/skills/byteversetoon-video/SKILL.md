@@ -45,15 +45,20 @@ Details and numbers are in [style-guide.md](style-guide.md). The short version:
 7. **One brand system** across a series' main video, Shorts and thumbnails.
 8. **Export sharp:** main videos at 2560×1440, Shorts at 1080×1920, 30 fps, x264 CRF 16 `-tune animation` `aq-mode=3`, AAC 320k. See `production/quality-profile.json` → `export`.
 
+## Motion styles (agreed 2026-12-22)
+
+Six styles: 1 kinetic text, 2 animated flow diagram, 3 hand-drawn line art, 4 3D exploded view, 5 shape morphing, 6 camera journey. All six are allowed in every series, with one leading in each: Tech Explainer an equal mix, System Design 2, Premium 4, জীবনের অদ্ভুত গল্প 6 (all in its painted look), Shorts 1 plus one or two others. Shorts also need characters, a story and full backgrounds. Read [motion-styles.md](motion-styles.md) before writing the storyboard.
+
 ## Production steps
 
 1. **Facts.** Verify technical claims with current primary sources and record claim → source. Mark analogies, invented UIs and example numbers as illustrative in the description.
-2. **Script and storyboard.** Hook in the first 3 seconds, a relatable example, one causal step at a time, a payoff, a brief subscribe ask. Record per shot: purpose, narration, claim/source, framing, action, mechanism shown, sound cue, transition, measured timing (`production/quality-profile.json` → `shotFields`).
+2. **Script and storyboard.** Hook in the first 3 seconds, a relatable example, one causal step at a time, a payoff, a brief subscribe ask. Record per shot: purpose, narration, claim/source, framing, action, mechanism shown, sound cue, transition, motion style, measured timing (`production/quality-profile.json` → `shotFields`).
 3. **Build** in a fresh episode folder; never overwrite finished videos.
    - Tech / System Design: copy `templates/tech-explainer/kit/` (canvas kit + runner), then add the episode `kit.js` and `film-*.js`. See its README.
    - Remotion / Three.js scenes: `templates/remotion-three` and the `bvt-remotion-animation` / `bvt-three-visualization` skills.
    - Storytelling: the series Remotion project; see [storytelling-series.md](storytelling-series.md).
    - Visual upgrades (approved 2026-12-20): `templates/visual-upgrades/` shows the animated system diagram with camera keyframes, word-synced kinetic Bangla captions, parallax camera moves with whip-pan / light-leak / zoom-punch transitions for storytelling, SFX mixing, and the shared thumbnail template. Reuse its patterns in every new episode; see its README.
+   - Motion styles (agreed 2026-12-22): `templates/motion-styles/` has one working page per style, a runner and a sound script. Copy the pages the storyboard calls for; see its README.
 4. **Self-check before showing the user:** `node run.cjs <film> audit 0.5` (text out of frame, overlaps, small text, Shorts UI zone), `stills ... --safe` for Shorts, and a phone-size contact sheet.
 5. **Preview approval (user requirement).** Show an animated preview with the real narration and captions. Wait for explicit approval of the current version before the final render. For a batch, every episode needs approval. The user can waive this for a job.
 6. **Final render and checks.** Run `templates/python/probe_video.py` (full decode) and `templates/python/visual_qa.py` (export settings, Shorts UI zone, dead stage, contact sheet). Fix warnings or tell the user why they stay.

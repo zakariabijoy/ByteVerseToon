@@ -1,0 +1,48 @@
+<!DOCTYPE html><meta charset=utf-8><body style="margin:0;background:#000"><canvas></canvas><script src=lib.js></script><script>
+initFilm(1920,1080,12.6);
+const G=cues('তাহলে@0 আসল@2 শত্রু@4 কে?@6|তাপ!@7|চার্জ@11 হওয়ার@13 সময়@16 ব্যাটারি@18|এমনিতেই@22 একটু@26 গরম@28 হয়।@31|এবার@34 তুমি@36 যদি@37 চার্জে@39|লাগিয়ে@41 গেম@43 খেলো,@45|ফোনটা@48 বালিশের@51 নিচে@54 রাখো,@56|কিংবা@58 কড়া@60 রোদে@61 ফেলে@63 রাখো?@65');
+const N=300;
+const D={// every shape is one closed outline, centred on 0,0
+ q:'M-150,-110 C-150,-330 170,-340 170,-120 C170,20 48,20 48,120 L-48,120 C-48,-30 66,-20 66,-120 C66,-215 -52,-215 -52,-110 Z',
+ flame:'M0,-340 C40,-210 210,-120 210,90 C210,240 110,320 0,320 C-110,320 -210,240 -210,90 C-210,0 -160,-60 -120,-120 C-105,-60 -80,-40 -50,-40 C-60,-150 -50,-250 0,-340 Z',
+ bat:'M-60,-300 L60,-300 L60,-250 L120,-250 C160,-250 180,-230 180,-190 L180,250 C180,290 160,310 120,310 L-120,310 C-160,310 -180,290 -180,250 L-180,-190 C-180,-230 -160,-250 -120,-250 L-60,-250 Z',
+ pad:'M0,-150 L150,-150 C260,-150 310,-60 340,70 C370,210 300,260 230,200 C190,165 160,120 110,120 L-110,120 C-160,120 -190,165 -230,200 C-300,260 -370,210 -340,70 C-310,-60 -260,-150 -150,-150 Z',
+ pillow:'M0,-170 C130,-170 240,-190 350,-215 C375,-220 390,-200 380,-175 C350,-60 350,60 380,175 C390,200 375,220 350,215 C240,190 130,170 0,170 C-130,170 -240,190 -350,215 C-375,220 -390,200 -380,175 C-350,60 -350,-60 -380,-175 C-390,-200 -375,-220 -350,-215 C-240,-190 -130,-170 0,-170 Z'};
+{let s='';for(let i=0;i<24;i++){const a=-Math.PI/2+i*Math.PI/12,r=i%2?215:320;s+=(i?'L':'M')+Math.cos(a)*r+','+Math.sin(a)*r}D.sun=s+'Z'}
+const PT={};
+function sample(d){const e=document.createElementNS('http://www.w3.org/2000/svg','path');e.setAttribute('d',d);const L=e.getTotalLength(),p=[];for(let i=0;i<N;i++){const q=e.getPointAtLength(L*i/N);p.push([q.x,q.y])}let ar=0;for(let i=0;i<N;i++){const a=p[i],b=p[(i+1)%N];ar+=a[0]*b[1]-b[0]*a[1]}if(ar<0)p.reverse();return p}
+function align(a,b){let best=1e18,bo=0;for(let o=0;o<N;o+=2){let s=0;for(let i=0;i<N;i+=5){const p=a[i],q=b[(i+o)%N];s+=(p[0]-q[0])**2+(p[1]-q[1])**2}if(s<best){best=s;bo=o}}return b.map((_,i)=>b[(i+bo)%N])}
+// key: start of morph, shape, fill colour, background tint, label
+const K=[[-1,'q','#2fe3ff','#0d3a6e'],[1.08,'flame','#ff6a3d','#7a1f1c'],[2.62,'bat','#c6ff3d','#1c5a3a'],[6.75,'pad','#8f7bff','#33227a'],[8.25,'pillow','#f3e8ff','#5a3f8f'],[9.9,'sun','#ffd23f','#9a5a10'],[11.35,'flame','#ff4d3d','#8a1a1c']];
+const MD=.5,cx=960,cy=475;
+function morphE(p){return p>=1?1:p<=0?0:eIO(p)+Math.sin(p*Math.PI)*.0+(p>.55?.05*Math.sin((p-.55)/.45*Math.PI):0)}
+let last;
+function shape(t){let i=0;while(i<K.length-1&&t>=K[i+1][0])i++;const a=K[Math.max(0,i-1)],b=K[i],p=i?prog(t,b[0],b[0]+MD):1,e=morphE(p);
+ const A=b.A||PT[b[1]],B=b.P;const spin=(1-e)*(i%2?-.5:.5)*Math.sin(p*Math.PI),pts=B.map((q,k)=>{const u=morphE(clamp(p*1.25-.25*((Math.sin(k/N*Math.PI*2)+1)/2)));const x=lerp(A[k][0],q[0],u),y=lerp(A[k][1],q[1],u);return[x,y]});return{i,a,b,p,e,pts,spin}}
+function path(pts,dx=0,dy=0,k=1){ctx.beginPath();for(let i=0;i<N;i++){const a=pts[i],b=pts[(i+1)%N],m=[(a[0]+b[0])/2*k+dx,(a[1]+b[1])/2*k+dy];i?ctx.quadraticCurveTo(a[0]*k+dx,a[1]*k+dy,...m):ctx.moveTo(...m)}ctx.closePath()}
+function render(t){ctx.globalAlpha=1;const s=shape(t),{i,p,e}=s;const w=prog(t,4.3,5.6);let col=mix(s.a[2],s.b[2],e),bgc=mix(s.a[3],s.b[3],e);if(s.b[1]==='bat'){col=mix(col,'#ff8a3d',w);bgc=mix(bgc,'#7a2f16',w)}else if(s.a[1]==='bat'&&i){col=mix('#ff8a3d',s.b[2],e);bgc=mix('#7a2f16',s.b[3],e)}
+ ctx.fillStyle=mix(bgc,C.ink,.55);ctx.fillRect(0,0,W,H);
+ // wave of the new colour grows out of the shape
+ for(let r=4;r>0;r--){const k=r*250+40*Math.sin(t*1.3+r)+(p<1?160*Math.sin(p*Math.PI):0);ctx.fillStyle=mix(mix(bgc,C.ink,.55),bgc,1-r*.18);ctx.beginPath();ctx.arc(cx,cy,k,0,7);ctx.fill()}
+ // burst particles at every change
+ if(i&&t-s.b[0]<1.1){const u=prog(t,s.b[0]+.12,s.b[0]+1.1);for(let k=0;k<22;k++){const a=k/22*Math.PI*2+rnd(k+i*30),d=260+(230+260*rnd(k+i*7))*eOut(u),r=(6+16*rnd(k+3))*(1-u);ctx.fillStyle=k%3?col:'#fff';ctx.beginPath();ctx.arc(cx+Math.cos(a)*d,cy+Math.sin(a)*d*.8,Math.max(0,r),0,7);ctx.fill()}}
+ const br=1+.018*Math.sin(t*5),sq=p<1?Math.sin(p*Math.PI)*.1:0;const id=s.b[1],inA=k=>clamp((prog(t,s.b[0]+MD*.75,s.b[0]+MD+.22)-k)/(1-k)),out=i<K.length-1?1-prog(t,K[i+1][0]-.12,K[i+1][0]+.04):1,d=inA(0)*out,pop=eBack(inA(0));
+ let jx=0;if(id==='pad')jx=Math.sin(t*38)*3;
+ at(cx+jx,cy,br,s.spin,()=>{ctx.scale(1+sq,1-sq);
+  if(id==='pillow'&&d>0){// the hot phone is trapped under the pillow
+   at(0,lerp(80,150,pop),1,-.04,()=>{glow(0,60,430,C.orange,.5+.2*Math.sin(t*6));ctx.fillStyle='#22344f';rr(-300,-20,600,150,40);ctx.fill();ctx.fillStyle='#ff7a45';rr(-270,70,540,34,14);ctx.fill()},d)}
+  if(id==='flame'||id==='sun')glow(0,20,620,col,.42*e);
+  ctx.fillStyle='rgba(0,0,0,.24)';path(s.pts,16,26);ctx.fill();path(s.pts);ctx.fillStyle=col;ctx.fill();ctx.save();path(s.pts);ctx.clip();ctx.globalAlpha=.2;ctx.fillStyle='#fff';ctx.beginPath();ctx.ellipse(-150,-230,420,250,-.5,0,7);ctx.fill();ctx.globalAlpha=.13;ctx.fillStyle='#000';ctx.beginPath();ctx.ellipse(120,400,520,240,-.2,0,7);ctx.fill();ctx.restore();
+  // question mark dot folds into the next shape
+  if(i===0||(i===1&&p<1)){const u=i?eIO(p):0;ctx.fillStyle=col;ctx.beginPath();ctx.arc(0,lerp(205,90,u),58*(1-u*.4)*(1+.08*Math.sin(t*9)),0,7);ctx.fill()}
+  ctx.globalAlpha=d;
+  if(id==='flame'){path(s.pts,0,120,.56);ctx.fillStyle='#ffd23f';ctx.fill();if(t>11){face(0,170,1.5,'sad',0,'#5a1208')}else face(0,170,1.5,'happy',0,'#5a1208');if(true){ctx.strokeStyle='#5a1208';ctx.lineWidth=12;ctx.lineCap='round';for(const k of[-1,1]){ctx.beginPath();ctx.moveTo(k*82,118);ctx.lineTo(k*34,140);ctx.stroke()}}}
+  if(id==='bat'){ctx.fillStyle='rgba(4,16,31,.86)';rr(-140,-210,280,480,34);ctx.fill();const lv=lerp(.2,.92,prog(t,3.0,6.6))*(d);ctx.save();rr(-124,-194,248,448,24);ctx.clip();ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(-140,270);for(let k=0;k<=24;k++)ctx.lineTo(-140+280*k/24,254-448*lv+Math.sin(k*.6+t*7)*8);ctx.lineTo(140,270);ctx.fill();ctx.restore();if(w<.45)bolt(0,-20,2.2,'#fff');else face(0,10,2,'sad',0,'#fff');if(w>0)for(const k of[-1,0,1]){ctx.strokeStyle=rgba(C.orange,w);ctx.lineWidth=14;ctx.lineCap='round';for(const sd of[-1,1]){ctx.beginPath();for(let j=0;j<=12;j++){const y=-150+j*26,x=sd*(265+45*(k+1))+Math.sin(j*.8-t*9+k)*13;j?ctx.lineTo(x,y+k*30):ctx.moveTo(x,y+k*30)}ctx.stroke()}}}
+  if(id==='pad'){ctx.fillStyle=C.navy;at(-190,-20,pop,Math.sin(t*9)*.08,()=>{rr(-68,-22,136,44,10);ctx.fill();rr(-22,-68,44,136,10);ctx.fill()});[[0,-52,C.lime],[52,0,C.red],[0,52,C.cyan],[-52,0,C.yellow]].forEach((b,k)=>{const pr=((t*7|0)%4)===k?.78:1;ctx.fillStyle=b[2];ctx.beginPath();ctx.arc(190+b[0],-20+b[1],27*pr*pop,0,7);ctx.fill()});bolt(0,-20,1.35*pop,'#fff')}
+  if(id==='pillow'){ctx.strokeStyle='rgba(120,90,180,.55)';ctx.lineWidth=6;ctx.setLineDash([24,16]);path(s.pts,0,0,.88);ctx.stroke();ctx.setLineDash([]);face(0,-10,2.1,'happy',1,'#5a3f8f');txt('z',150,-60-20*Math.sin(t*3),70,'#8f7bff',800,'center','Inter');txt('z',210,-105-20*Math.sin(t*3+1),50,'#8f7bff',800,'center','Inter')}
+  if(id==='sun'){ctx.fillStyle='#ffb21e';ctx.beginPath();ctx.arc(0,0,178,0,7);ctx.fill();face(0,-6,2.4,'joy',0,'#6b3300')}
+  ctx.globalAlpha=1});
+ const LAB={flame:'তাপ!',bat:w>.4?'গরম হচ্ছে':'চার্জ হচ্ছে',pad:'গেম',pillow:'বালিশের নিচে',sun:'কড়া রোদ'};if(LAB[id]&&d>0){const L=LAB[id],S=id==='flame'?120:84,Y=id==='flame'?300:0,X=cx+(i%2?1:-1)*({flame:270,bat:lerp(240,400,clamp(w*5)),pad:415,pillow:425,sun:365}[id]);at(X,470,lerp(.6,1,pop),0,()=>{txt(L,0,S*.33,id==='pillow'?78:S,'#fff',850,i%2?'left':'right')},d)}
+ caption(t,G,11.55)}
+(async()=>{await loadFonts();for(const k in D)PT[k]=sample(D[k]);K[0].P=PT.q;for(let i=1;i<K.length;i++){K[i].A=K[i-1].P;K[i].P=align(K[i].A,PT[K[i][1]])}render(0);window.READY=true})();
+</script>

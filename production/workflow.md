@@ -18,6 +18,10 @@ For new technology topics, use the [approved battery revision 03 direction](../.
 
 Use the [causal explainer reference](../.agents/skills/byteversetoon-video/causal-explainer-reference.md) for clear visual hierarchy and progressive cause-and-effect animation. Apply it within the current brief and approved styling.
 
+## Six motion styles (2026-12-22)
+
+Follow the [motion styles plan](../.agents/skills/byteversetoon-video/motion-styles.md): all six styles are allowed in every series and one leads in each. Mark each scene's style in the storyboard. Shorts need full backgrounds, characters and a story behind the kinetic text. Working pages: `templates/motion-styles/`.
+
 ## Tech explainer thumbnails and titles (2026-11-15)
 
 Read the [thumbnail and title guide](../.agents/skills/byteversetoon-video/thumbnails-and-titles.md). Create topic-related bright high-contrast artwork, oversized bold mobile-readable text and genuinely distinct alternatives when requested. Use the selected yellow/blue battery comparison as a design reference, while the video keeps its separately approved navy style. Write an accurate curiosity-led title that complements the thumbnail. Preserve the user's chosen pair; workflow updates do not authorize altering published metadata. Generated artwork remains in the media workspace; Git carries the portable guidance.

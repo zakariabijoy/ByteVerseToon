@@ -64,6 +64,7 @@
     "mechanismShown",
     "soundCue",
     "transition",
+    "motionStyle",
     "measuredTiming"
   ],
   "reviewCategories": [
@@ -83,7 +84,7 @@
   ],
   "reviewRule": "Record evidence separately for every category. No automatic creative or listening approval from technical checks.",
   "listeningRule": "Listen through the complete final export when supported. Otherwise explicitly keep listening review pending for the user.",
-  "updatedOn": "2026-12-20",
+  "updatedOn": "2026-12-22",
   "characterInteractionRule": "Required for character scenes; mark not applicable for a phone/interface scene and review the animated mechanism instead.",
   "phoneInterfaceWorkflow": "phone-interface-workflow.md",
   "cleanupRule": "Always prepare a read-only file plan, show scope/counts/estimated savings and preserved items, ask the user, and wait for explicit approval of the current plan before any deletion. Publication or a general cleanup request does not bypass confirmation; expanded scope requires another approval.",
@@ -168,6 +169,38 @@
       "yTo": 1440
     },
     "note": "Keep in sync with SHORTS in templates/tech-explainer/kit/lib.js and SAFE in templates/python/visual_qa.py"
+  },
+  "motionStyles": {
+    "agreedOn": "2026-12-22",
+    "guide": "../.agents/skills/byteversetoon-video/motion-styles.md",
+    "templates": "templates/motion-styles",
+    "styles": {
+      "1": "kinetic text",
+      "2": "animated flow diagram",
+      "3": "hand-drawn line art",
+      "4": "3D exploded view",
+      "5": "shape morphing",
+      "6": "camera journey"
+    },
+    "allowedInEverySeries": true,
+    "lead": {
+      "techExplainer": "equal mix",
+      "systemDesign": 2,
+      "premium": 4,
+      "jibonerOdbhutGolpo": 6,
+      "shorts": 1
+    },
+    "shorts": {
+      "otherStylesPerShort": [
+        1,
+        2
+      ],
+      "require": [
+        "full background",
+        "characters",
+        "small story with a payoff"
+      ]
+    }
   },
   "visualRules": {
     "minTextPx": {
