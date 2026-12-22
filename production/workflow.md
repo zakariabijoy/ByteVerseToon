@@ -20,7 +20,7 @@ Use the [causal explainer reference](../.agents/skills/byteversetoon-video/causa
 
 ## Nine motion styles (2026-12-23)
 
-Follow the [motion styles plan](../.agents/skills/byteversetoon-video/motion-styles.md): all nine styles are allowed in every series and one leads in each. Apply its classy finish rules. Mark each scene's style in the storyboard. Shorts need full backgrounds, characters and a story behind the kinetic text. Working pages: `templates/motion-styles/`.
+Follow the [motion styles plan](../.agents/skills/byteversetoon-video/motion-styles.md): every long video uses all nine styles with one leading per series, and each Short uses three or four. Apply its classy finish rules. Mark each scene's style in the storyboard. Shorts need full backgrounds, characters and a story behind the kinetic text. Working pages: `templates/motion-styles/`.
 
 ## Tech explainer thumbnails and titles (2026-11-15)
 

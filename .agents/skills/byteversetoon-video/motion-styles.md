@@ -2,19 +2,22 @@
 
 Styles 1 to 6 were agreed with the user on 2026-12-22 and first used in full in the approved Bangla noise cancelling video. The user kept those six and added 7 to 9 on 2026-12-23. This file is the source of truth for which style leads where. Working examples: `templates/motion-styles/` (see its README for commands).
 
-## The plan: all nine allowed, one leads
+## The plan: all nine in long videos, three or four in Shorts
 
-Every series may use any of the nine styles. Each has its own lead so the series do not start to look the same.
+Rule confirmed by the user on 2026-12-23:
 
-| Series | Lead | From the new styles | How to use the others |
-|---|---|---|---|
-| Tech Explainer | None: an equal mix of 1 to 6 | 7 for gadgets, 8 for opening scenes | Choose by scene. Keep 3 to short bursts |
-| System Design | 2 Flow diagram, on glass cards | 9 for the shot of the whole system | The others support the diagram. Byte robot for short reactions. Keep 3 to short bursts |
-| Premium series (in planning) | 4 3D exploded view | 7 and 8 | Build in Three.js, not Blender. No mascot |
-| জীবনের অদ্ভুত গল্প | 6 Camera journey | 8 inside the painted backgrounds | Draw every style in the series' painted look. Diagrams, 3D, 7 and 9 only when the story needs them, so they do not break the emotion |
-| Shorts (every series) | 1 Kinetic text | 7 or 8 can be the second style | One or two other styles per Short, so three at most. Read "Shorts" below |
+- **Long videos, every series:** use all nine styles in each video. One style leads.
+- **Shorts, every series:** use three or four styles in each Short, counting the lead.
 
-The user chose the nine styles and the leads. The last two columns are recommendations the user has seen, so adjust them when a brief needs it. If a premium brief does ask for a realistic Blender GPU render, keep it short: about an hour for 5 seconds on the user's PC.
+| Series | Lead | How to fit the others |
+|---|---|---|
+| Tech Explainer | None: an equal mix of all nine | Choose by scene. 7 suits gadgets, 8 suits opening scenes |
+| System Design | 2 Flow diagram, on glass cards | The others support the diagram. 9 suits the shot of the whole system. Byte robot for short reactions |
+| Premium series (in planning) | 4 3D exploded view | 7 and 8 sit closest to the lead. Build in Three.js, not Blender. No mascot |
+| জীবনের অদ্ভুত গল্প | 6 Camera journey | Draw every style in the series' painted look, with 8 inside the painted backgrounds. Give diagrams, 3D, 7 and 9 short moments that serve the story, so they do not break the emotion |
+| Shorts (every series) | 1 Kinetic text | Add two or three others. 7 and 8 suit Shorts well. Read "Shorts" below |
+
+A style that does not suit the series can be brief (3 hand-drawn in System Design, for example), but in a long video it still appears. The user chose the nine styles, the leads and the counts; the last column is a recommendation, so adjust it when a brief needs it. If a premium brief does ask for a realistic Blender GPU render, keep it short: about an hour for 5 seconds on the user's PC.
 
 The current brief can override the plan for one episode.
 
@@ -50,7 +53,7 @@ Recommended with the 2026-12-23 samples. In জীবনের অদ্ভু�
 ## Mixing them
 
 - Mark the style of every scene in the script and storyboard before animating (`motionStyle` in `shotFields`).
-- Pick the style that explains the line being spoken. Do not rotate styles for variety alone.
+- Give each scene the style that best explains the line being spoken. In a long video, check the storyboard for all nine and place any missing one where it explains something.
 - Change style at a section change, and link the two with the video's one kind of transition (usually a camera push) and a whoosh.
 - Keep one palette, font, caption style and cast across all styles in a video.
 

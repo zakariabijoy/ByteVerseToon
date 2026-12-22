@@ -47,7 +47,7 @@ Details and numbers are in [style-guide.md](style-guide.md). The short version:
 
 ## Motion styles (updated 2026-12-23)
 
-Nine styles: 1 kinetic text, 2 animated flow diagram, 3 hand-drawn line art, 4 3D exploded view, 5 shape morphing, 6 camera journey, 7 X-ray scan, 8 layered depth, 9 isometric city. All are allowed in every series, with one leading in each: Tech Explainer an equal mix of 1 to 6, System Design 2, Premium 4, জীবনের অদ্ভুত গল্প 6 (all in its painted look), Shorts 1 plus one or two others. Shorts also need characters, a story and full backgrounds. Every series gets the classy finish: one hero per scene, calm full backgrounds, glass labels, few large words, no neon or glitch. Read [motion-styles.md](motion-styles.md) before writing the storyboard.
+Nine styles: 1 kinetic text, 2 animated flow diagram, 3 hand-drawn line art, 4 3D exploded view, 5 shape morphing, 6 camera journey, 7 X-ray scan, 8 layered depth, 9 isometric city. Every long video uses all nine, with one leading per series: Tech Explainer an equal mix, System Design 2, Premium 4, জীবনের অদ্ভুত গল্প 6 (all in its painted look), Shorts 1. Each Short uses three or four styles, counting the lead. Shorts also need characters, a story and full backgrounds. Every series gets the classy finish: one hero per scene, calm full backgrounds, glass labels, few large words, no neon or glitch. Read [motion-styles.md](motion-styles.md) before writing the storyboard.
 
 ## Production steps
 

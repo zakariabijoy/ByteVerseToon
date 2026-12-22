@@ -185,18 +185,18 @@
       "8": "layered depth",
       "9": "isometric city"
     },
-    "allowedInEverySeries": true,
+    "longVideos": "use all nine in every video",
     "lead": {
-      "techExplainer": "equal mix of 1 to 6",
+      "techExplainer": "equal mix",
       "systemDesign": 2,
       "premium": 4,
       "jibonerOdbhutGolpo": 6,
       "shorts": 1
     },
     "shorts": {
-      "otherStylesPerShort": [
-        1,
-        2
+      "stylesPerShortIncludingLead": [
+        3,
+        4
       ],
       "require": [
         "full background",

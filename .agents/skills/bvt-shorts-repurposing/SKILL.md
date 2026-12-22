@@ -18,7 +18,7 @@ Author a 1080×1920 edition in the [Studio template](../../../studio/README.md) 
 
 ## Style and story (see [motion-styles.md](../byteversetoon-video/motion-styles.md#shorts))
 
-- Kinetic text leads, with one or two of the other motion styles per Short (X-ray scan and layered depth suit Shorts well). Three styles at most.
+- Kinetic text leads, with two or three of the other motion styles, so three or four per Short in total (X-ray scan and layered depth suit Shorts well).
 - The words sit on top of a full scene: a real place in the background, characters who act or react, and a small story with a payoff. Never big words or a single icon on an empty background.
 - Reuse the main video's places, characters and 3D models, recomposed for portrait.
 

@@ -14,7 +14,7 @@ Use the selected framework and exact pinned dependencies. ByteVerseToon wordmark
 
 ## Motion styles
 
-Camera journey leads in জীবনের অদ্ভুত গল্প. Layered depth can move the painted backgrounds. The other styles are allowed when drawn in the series' painted look; diagrams, 3D, X-ray scan and isometric city only when the story needs them. See [motion-styles.md](motion-styles.md).
+Camera journey leads in জীবনের অদ্ভুত গল্প. Layered depth can move the painted backgrounds. Each full episode uses all nine styles, drawn in the series' painted look; diagrams, 3D, X-ray scan and isometric city get short moments that serve the story. See [motion-styles.md](motion-styles.md).
 
 ## Cross-PC handoff
 
