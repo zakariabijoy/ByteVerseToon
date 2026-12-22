@@ -1,4 +1,4 @@
-// Shared helpers for the six motion styles. Every page exposes render(t) and window.FILM.
+// Shared helpers for all motion-style pages. Every page exposes render(t) and window.FILM.
 const C={navy:'#071a33',navy2:'#0b2547',cyan:'#2fe3ff',lime:'#c6ff3d',white:'#f4fbff',red:'#ff4d5e',yellow:'#ffd23f',orange:'#ff8a3d',ink:'#04101f',dim:'#8fa9c4'};
 let cv,ctx,W,H;
 function initFilm(w,h,dur){cv=document.querySelector('canvas');cv.width=W=w;cv.height=H=h;ctx=cv.getContext('2d',{willReadFrequently:true});window.FILM={W:w,H:h,dur};}

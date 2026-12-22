@@ -1,0 +1,57 @@
+<!DOCTYPE html><meta charset=utf-8><body style="margin:0;background:#000"><canvas></canvas>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script><script src=lib.js></script><script src=classy2d.js></script><script>const DUR=17;initFilm(1920,1080,DUR);FILM.t0=+(new URLSearchParams(location.search).get('t0')||0)</script><script type=module>
+// System design sample: what happens when the primary database dies
+import{T,gl,env,M,E,tex,ct,add,box,cyl,sun,pj,byte3}from'./t3.js';
+await loadFonts();
+const s=new T.Scene(),oc=new T.OrthographicCamera(-16,16,9,-9,.1,120);s.environment=env;s.environmentIntensity=.4;sun(s,'#ffe2c0',2.2,[-9,15,6],16);sun(s,'#4b8cff',1.4,[9,4,-8],0);
+const bot=new T.PointLight('#ff4d5e',0,9);s.add(bot);const grn=new T.PointLight('#c6ff3d',0,9);s.add(grn);
+box(s,20,.5,14,M('#1c3870',.7,.1),0,-.25,0,.24);box(s,20.5,.2,14.5,E('#24bfe6',.75),0,-.67,0,.1);box(s,21,.4,15,M('#0f2148',.4,.3),0,-1.0,0,.18);
+for(let i=-9;i<=9;i++)box(s,.02,.02,13.4,M('#2f57a0',.5,.1),i,.005,0,.005).castShadow=false;for(let i=-6;i<=6;i++)box(s,19.4,.02,.02,M('#2f57a0',.5,.1),0,.005,i,.005).castShadow=false;
+const ped=(x,z,w)=>{box(s,w,.24,w,M('#2b52a0',.25,.35),x,.12,z,.1);box(s,w-.3,.06,w-.3,M('#3f73cf',.2,.3),x,.27,z,.03)};
+// phone
+const PH=[-6.6,2.6];ped(...PH,3);const pg=new T.Group();pg.position.set(PH[0],.3,PH[1]);pg.rotation.y=.25;s.add(pg);box(pg,2.2,4.1,.3,M('#cfdced',.2,.9),0,2.1,0,.14);
+const pt=tex(440,820,(c,w,h)=>{c.fillStyle=lg(c,0,0,w,h,'#15306b','#2a63c9');c.fillRect(0,0,w,h);ct(c,'জমা হলো',w/2,190,74,'#cfe3ff',600);ct(c,'৳৫০০',w/2,340,150,'#fff',850);c.fillStyle='#c6ff3d';c.beginPath();c.arc(w/2,530,88,0,7);c.fill();c.strokeStyle='#07162e';c.lineWidth=22;c.lineCap=c.lineJoin='round';c.beginPath();c.moveTo(w/2-38,532);c.lineTo(w/2-8,564);c.lineTo(w/2+42,500);c.stroke()});const ps=new T.Mesh(new T.PlaneGeometry(2.0,3.86),M('#fff',.2,0,{map:pt,emissiveMap:pt,emissive:'#fff',emissiveIntensity:.75}));ps.position.set(0,2.1,.156);pg.add(ps);
+// databases
+const wh=()=>M('#e6eff9',.2,.3);function db(x,z,k){ped(x,z,3.1*k);const g=new T.Group();g.position.set(x,.3,z);g.scale.setScalar(k);s.add(g);g.body=[];g.ring=[];for(let i=0;i<3;i++){g.body.push(cyl(g,1.15,.86,wh(),0,.46+i*1.02,0));g.ring.push(cyl(g,1.17,.13,E('#2fe3ff',.9),0,.95+i*1.02,0))}cyl(g,1.0,.03,M('#bfe9f7',.2,.2),0,3.03,0);return g}
+const P0=[-.2,.4],R1=[6.3,-3.4],R2=[6.3,3.6],A=db(...P0,1.15),B=db(...R1,.95),D=db(...R2,.95);
+const cc=(g,col,e,body)=>{g.ring.forEach(r=>{r.material.color.set(col);r.material.emissive.set(col);r.material.emissiveIntensity=e});g.body.forEach(b=>b.material.color.set(body))};
+// lines
+function line(pts,col){const V=pts.map(p=>new T.Vector3(p[0],.34,p[1])),c=new T.CurvePath(),m=E(col,.6),L=[];let tot=0;for(let i=1;i<V.length;i++){c.add(new T.LineCurve3(V[i-1],V[i]));tot+=V[i].distanceTo(V[i-1])}let acc=0;for(let i=1;i<V.length;i++){const a=V[i-1],b=V[i],l=b.distanceTo(a),o=box(s,Math.abs(b.x-a.x)+.12,.04,Math.abs(b.z-a.z)+.12,m,(a.x+b.x)/2,.06,(a.z+b.z)/2,.01);o.castShadow=false;L.push(o)}return{c,m,L,col}}
+const l1=line([[-5.1,2.6],[-3.6,2.6],[-3.6,.4],[-2,.4]],'#2fe3ff'),l2=line([[1.6,.4],[3.2,.4],[3.2,-3.4],[4.8,-3.4]],'#2fe3ff'),l3=line([[1.6,.4],[3.2,.4],[3.2,3.6],[4.8,3.6]],'#2fe3ff'),l4=line([[-6.6,1.0],[-6.6,-5.4],[6.3,-5.4],[6.3,-4.9]],'#c6ff3d'),l5=line([[7.9,-3.4],[9,-3.4],[9,3.6],[7.8,3.6]],'#c6ff3d');
+const pk=[];for(let i=0;i<14;i++){const o=box(s,.42,.42,.42,E('#ffffff',.2),0,0,0,.1);o.visible=false;pk.push(o)}
+const by=byte3();by.scale.setScalar(1.15);s.add(by);
+// small trees and data-centre blocks for a full scene
+for(const[x,z,k]of[[-9,-5.8,1],[-8.7,-4.3,.8],[-9,5.7,1],[9,6.1,1],[-1.6,-3.2,1],[-.4,-3.6,.8],[-9.1,.3,.9],[2.2,-1.6,.8]]){cyl(s,.06,.5*k,M('#7a5238',.8,0),x,.25*k,z);add(s,new T.IcosahedronGeometry(.42*k,3),M('#3fae8c',.7,0),x,.8*k,z)}
+const st=tex(256,384,(c,w,h)=>{c.fillStyle='#14233f';c.fillRect(0,0,w,h);for(let i=0;i<6;i++){c.fillStyle='#27406e';c.beginPath();c.roundRect(16,16+i*61,w-32,47,9);c.fill();for(let j=0;j<3;j++){c.fillStyle=j===2?'#2fe3ff':'#c6ff3d';c.beginPath();c.arc(44+j*28,40+i*61,8,0,7);c.fill()}}});for(const[x,z]of[[-4.4,-3.2],[-3.0,-3.2],[1.4,-3.9]]){const f=M('#fff',.3,.3,{map:st,emissiveMap:st,emissive:'#fff',emissiveIntensity:.55}),d=M('#4c69a8',.3,.3);const o=new T.Mesh(new T.BoxGeometry(1.1,1.9,1.1),[d,d,d,d,f,f]);o.position.set(x,.95,z);o.castShadow=o.receiveShadow=true;s.add(o)}
+const bgC2=mk(W,H);{const q=bgC2.getContext('2d');q.fillStyle=lg(q,0,0,W,H,'#0a1a42','#1b2b68','#3a2f6a');q.fillRect(0,0,W,H);rg(q,1500,200,900,'#e98a6b',.26);rg(q,300,900,900,'#2fa8e3',.24)}
+// opening room
+layer(.12,0,(k,w,h)=>{k.fillStyle=lg(k,0,0,0,1050,'#0c1a42','#2b2f6e','#7a4a86','#e98a6b','#ffc078');k.fillRect(0,0,w,h);rg(k,1900,300,330,'#ffe9c4',.38);k.fillStyle='#fff1d6';k.beginPath();k.arc(1900,300,58,0,7);k.fill();for(let i=0;i<60;i++){k.fillStyle=`rgba(255,255,255,${.2+.5*rnd(i)})`;k.beginPath();k.arc(rnd(i+3)*w,rnd(i+80)*460,1+1.8*rnd(i+5),0,7);k.fill()}});
+layer(.22,8,(k,w)=>skyline(k,w,1000,3,'#5b4682','#ffd79a',160,480,.24));layer(.36,7,(k,w)=>skyline(k,w,1120,51,'#2c2c62','#ffc873',180,560,.4));layer(.55,6,(k,w)=>skyline(k,w,1340,97,'#141d47','#ffb95e',160,560,.45));
+layer(.8,2,(k,w,h)=>{k.fillStyle=lg(k,0,1130,0,h,'#26305f','#121a3a');k.fillRect(0,1130,w,h);k.fillStyle='rgba(255,200,150,.45)';k.fillRect(0,1130,w,5)});
+const LN=(t,a,b)=>clamp(prog(t,a,b));
+function run(l,t,a,b,n,gap,col){let c=0;for(let i=0;i<n;i++){const u=(t-a-i*gap)/b;if(u<=0||u>=1)continue;const o=pk[IX++];if(!o)return;o.visible=true;o.position.copy(l.c.getPointAt(eIO(u)*.999));o.position.y=.5;o.material.emissive.set(col);o.material.emissiveIntensity=1;GL.push([o.position.toArray(),col,Math.sin(u*Math.PI)])}}
+let IX=0,GL=[];
+function iso(t){IX=0;GL=[];pk.forEach(p=>p.visible=false);const dead=prog(t,7.2,7.5),up=eIO(prog(t,9.8,10.5)),flick=dead<1?(Math.sin(t*70)>.2?1:0):1;
+ cc(A,mix('#2fe3ff','#ff4d5e',dead*flick),lerp(.9,.55,prog(t,7.5,8.2)),mix('#e6eff9','#7f5566',prog(t,7.2,8)));cc(B,mix('#2fe3ff','#c6ff3d',up),.9+.5*up,'#e6eff9');A.rotation.z=.05*Math.sin((t-7.2)*40)*Math.exp(-(t-7.2)*4)*(t>7.2?1:0);A.position.y=.3-.12*prog(t,7.5,8);const bs=.95*(1+.16*up);B.scale.setScalar(bs);
+ bot.position.set(P0[0],3.5,P0[1]+2);bot.intensity=26*dead*(.7+.3*Math.sin(t*6));grn.position.set(R1[0]-1,4,R1[1]+2.4);grn.intensity=26*up;
+ for(const l of[l1,l2,l3]){const c=mix(l.col,'#5b3350',dead);l.m.color.set(c);l.m.emissive.set(c);l.m.emissiveIntensity=lerp(.6,.12,dead)}for(const[l,a]of[[l4,10.4],[l5,12.6]]){const v=t>a;l.L.forEach((o,i)=>o.visible=t>a+i*.18);}
+ run(l1,t,3.3,1.0,4,.95,'#2fe3ff');run(l2,t,4.5,1.0,3,.95,'#2fe3ff');run(l3,t,4.6,1.0,3,.95,'#2fe3ff');run(l4,t,11.0,1.7,5,.95,'#c6ff3d');run(l5,t,13.0,1.2,3,.95,'#c6ff3d');
+ // Byte
+ const bi=eBack(prog(t,8.1,8.7));by.visible=bi>0;by.scale.setScalar(Math.max(.001,1.5*bi));const mv=eIO(prog(t,9.1,9.9));by.position.set(lerp(-1.6,-.9,mv),.9+.14*Math.sin(t*2.6)+Math.sin(mv*Math.PI)*.8,lerp(5.6,5.8,mv));by.rotation.y=lerp(.35,.75,mv);by.mood(t<9.6?'warn':(t%2.6<.12?'blink':t>10.4?'happy':'ok'));by.head.rotation.z=.07*Math.sin(t*2);by.arms[1].rotation.z=lerp(.2,2.3,mv)+.12*Math.sin(t*7)*mv;by.arms[0].rotation.z=-.25;
+ const z=lerp(1.9,.92,eIO(prog(t,2.6,4.0)))*lerp(1,1.1,eIO(prog(t,7.0,8)))*lerp(1,.95,eIO(prog(t,10.2,11.4))),az=.62+.012*t,fx=lerp(PH[0],0,eIO(prog(t,2.6,3.9))),fz=lerp(PH[1],0,eIO(prog(t,2.6,3.9)));oc.zoom=z;oc.position.set(fx+Math.sin(az)*30,25.2,fz+Math.cos(az)*30);oc.lookAt(fx,lerp(2,.5,eIO(prog(t,2.6,3.9))),fz);oc.updateProjectionMatrix();oc.updateMatrixWorld();
+ ctx.drawImage(bgC2,0,0);for(let i=0;i<26;i++){const x=(rnd(i)*2000+t*(8+14*rnd(i+4)))%2000-40,y=rnd(i+40)*1080;ctx.fillStyle=`rgba(170,215,255,${.03+.06*rnd(i+7)})`;ctx.beginPath();ctx.arc(x,y,5+22*rnd(i+3),0,7);ctx.fill()}
+ if(dead){const g=ctx.createRadialGradient(960,540,200,960,540,1200);g.addColorStop(0,'rgba(255,60,80,0)');g.addColorStop(1,`rgba(160,20,50,${.4*dead*(1-up)})`);ctx.fillStyle=g;ctx.fillRect(0,0,W,H)}
+ gl.render(s,oc);ctx.save();ctx.shadowColor='rgba(2,6,24,.6)';ctx.shadowBlur=60;ctx.shadowOffsetY=50;ctx.drawImage(gl.domElement,0,0);ctx.restore();
+ for(const[p,c,a]of GL){const[x,y]=pj(oc,p);glow(x,y,56,c,.7*Math.min(1,a*4))}
+ const la=(a,b)=>prog(t,a,a+.5)*(1-prog(t,b-.25,b)),Lb=(s,p,o,a,b,c,z=42)=>{const e=la(a,b);if(e>0)label(s,pj(oc,p),o,e,c,z)};
+ Lb('অ্যাপ',[PH[0],4.4,PH[1]],[-120,-80],3.7,99,C.cyan);Lb('প্রাইমারি',[P0[0],3.9,P0[1]],[-90,-130],3.9,7.2);Lb('প্রাইমারি বন্ধ!',[P0[0],3.9,P0[1]],[-90,-130],7.35,99,C.red,46);Lb('রেপ্লিকা ১',[R1[0],3.4,R1[1]],[40,-110],4.6,9.8);Lb('নতুন প্রাইমারি',[R1[0],3.8,R1[1]],[20,-110],10.0,99,C.lime,48);Lb('রেপ্লিকা ২',[R2[0],3.4,R2[1]],[190,-40],4.8,99)}
+const CP=[[3.9,5.7,'টাকার হিসাব আগে *প্রাইমারিতে* লেখা হয়'.replace('প্রাইমারিতে*','প্রাইমারিতে')],[5.7,7.2,'তারপর *কপি যায় রেপ্লিকাতে'],[7.4,9.6,'হঠাৎ প্রাইমারি *বন্ধ!'],[9.8,12.4,'একটা রেপ্লিকা *দায়িত্ব নেয়'],[12.4,16.4,'কপি আগেই পৌঁছালে হিসাব *ঠিক থাকে']];
+function open_(t){const px=t*-26;for(const l of LAY){const z=1+t*.03*l.depth+eIO(prog(t,2.1,3))*.5*l.depth;ctx.save();ctx.translate(960+px*l.depth,540);ctx.scale(z,z);ctx.drawImage(l.c,-1250,-700,2500,1400);ctx.restore()}vig(.55);
+ const p=eOut(prog(t,.1,1.0)),k=1+.02*t+eIn(prog(t,2.1,3))*.9;ctx.save();ctx.translate(520,600+(1-p)*260);ctx.scale(k,k);ctx.rotate(-.07);ctx.translate(-520,-600);glow(520,600,520,'#4aa8ff',.3);phoneBody(520,600,390,800,'#dcecff');
+ rr(343,218,354,764,46);ctx.save();ctx.clip();ctx.fillStyle=lg(ctx,343,218,697,982,'#15306b','#2a63c9');ctx.fillRect(343,218,354,764);txt('মোবাইল ব্যাংক',520,350,38,'#cfe3ff',600);txt('৳৫০০',520,500,112,C.white,850);const d=t>1.55;const pr=prog(t,1.35,1.5)*(1-prog(t,1.5,1.7));if(!d){at(520,720,1-.08*pr,0,()=>{ctx.fillStyle=C.lime;rr(-135,-52,270,104,52);ctx.fill();txt('জমা দাও',0,17,50,C.ink,800)})}else at(520,700,eBack(prog(t,1.55,1.95)),0,()=>{glow(0,0,190,C.lime,.5);ctx.fillStyle=C.lime;ctx.beginPath();ctx.arc(0,0,80,0,7);ctx.fill();ctx.strokeStyle=C.ink;ctx.lineWidth=18;ctx.lineCap=ctx.lineJoin='round';ctx.beginPath();ctx.moveTo(-34,2);ctx.lineTo(-8,30);ctx.lineTo(38,-26);ctx.stroke()});const q=prog(t,1.4,1.9);if(q>0&&q<1){ctx.strokeStyle=`rgba(255,255,255,${1-q})`;ctx.lineWidth=8;ctx.beginPath();ctx.arc(520,720,40+150*q,0,7);ctx.stroke()}ctx.restore();ctx.restore();
+ title('ডাটাবেস মরে গেলে','টাকাটা কোথায় যাবে?',850,490,t,.35,2.6,'left',104)}
+window.render=t=>{ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.clearRect(0,0,W,H);
+ if(t<2.6)open_(t);else if(t<3.1){open_(t);const c=snap(),p=eIO(prog(t,2.6,3.1));iso(t);push(c,1+.5*p,1-p,520,600)}else iso(t);
+ cap2(t,CP,H-95,46);brand('সিস্টেম ডিজাইন');fade(t,DUR)};
+render(0);window.READY=true;
+</script>

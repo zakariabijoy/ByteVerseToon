@@ -42,7 +42,7 @@ These numbers live in `SHORTS` in `templates/tech-explainer/kit/lib.js`, in `pro
 - Something meaningful changes every 2 to 4 seconds: a cut, a push-in, a state change, a label popping in. Idle blinking, bobbing or a slow zoom on a static frame does not count.
 - Animate the mechanism the narration describes, at the moment it is said.
 - Camera: keyframed push-ins and pans that follow the subject (packet, ledger row, speaking face), parallax between background and cast layers, light shake only on impact beats. Transitions are a whip-pan, a light-leak wipe or a zoom punch (0.3 to 0.45 s), each with a whoosh. Patterns and timings: `templates/visual-upgrades/README.md`.
-- Motion styles: all six are allowed in every series and one leads in each. The plan is in [motion-styles.md](motion-styles.md).
+- Motion styles: all nine are allowed in every series and one leads in each. The plan and the classy finish rules are in [motion-styles.md](motion-styles.md). Use one kind of transition per video.
 - Captions may be word-synced: the spoken word gets the accent box with a small pop, upcoming words of the same group wait dimmed. Still a hard cut between groups.
 - Thumbnails come from the one `thumbnail(cfg)` layout in `templates/visual-upgrades/thumbnail.html`: series tag + episode pill, 2-line headline with one highlighted word, hero on the right, one sticker, avatar + wordmark.
 
@@ -58,7 +58,7 @@ These numbers live in `SHORTS` in `templates/tech-explainer/kit/lib.js`, in `pro
 ## 2. System Design
 
 - **Look:** navy background with the cyan blueprint grid and perspective floor from Ep 7, lime keyword highlight, glossy device and server cards.
-- **Lead motion style:** animated flow diagram.
+- **Lead motion style:** animated flow diagram on glass cards, with an isometric city for the shot of the whole system.
 - **Series accent:** cyan. Title card and thumbnails carry a small "সিস্টেম ডিজাইন" tag with the episode number.
 - **Host:** the Byte robot mascot appears at every section change and reacts (confused, aha, warning). It is the face of the series and belongs on the thumbnail.
 - **Recurring props:** phone app (SnackDash style), server with face, ledger table, request packet with tag chip, receipt. When a ledger or table is the topic, zoom in until its text is 36 px or more.
@@ -68,7 +68,7 @@ These numbers live in `SHORTS` in `templates/tech-explainer/kit/lib.js`, in `pro
 ## 3. Tech Explainer
 
 - **Look:** navy illustrated depth from the approved battery revision 03 ([approved-navy-explainer.md](approved-navy-explainer.md)).
-- **Motion styles:** an equal mix of all six, chosen by scene.
+- **Motion styles:** an equal mix of styles 1 to 6, chosen by scene. Add the X-ray scan for gadgets and layered depth for openings.
 - **Series accent:** lime. Its own title card and a "টেক এক্সপ্লেইনার" tag so it does not look identical to System Design.
 - **Strengths to keep:** physical metaphors with characters (Dhaka bus for lithium ions, ghost for heat, flame face). Give the intro and the ending the same density and motion as the best middle scenes.
 - **Thumbnails:** a face or emotion on the device or charger beats a plain object. Every number on a thumbnail must match the video (Fast Charging Short thumbnails said 240W for a 120W video).
@@ -78,7 +78,7 @@ These numbers live in `SHORTS` in `templates/tech-explainer/kit/lib.js`, in `pro
 
 Read [storytelling-series.md](storytelling-series.md) for story, cast and audio rules. Visual rules:
 
-- **Lead motion style:** camera journey. Any other style is drawn in the painted look; diagrams and 3D only when the story needs them.
+- **Lead motion style:** camera journey, with layered depth inside the painted backgrounds. Any other style is drawn in the painted look; diagrams and 3D only when the story needs them.
 - **Cast:** Rafi, Sajid, Tanvir, Maya, Karim Chacha, as in their approved sheets. New characters use the existing style reference and an image prompt like `tanvir-image-prompt.txt`.
 - **Character sheets:** for each main character keep a pose sheet and an 8-expression sheet (neutral, happy, sad, angry, surprised, worried, smug, speaking) with 5 or 6 mouth shapes per pose for lip sync.
 - **Lip sync:** drive mouth shapes from the supplied recording with Rhubarb Lip Sync (`--recognizer phonetic`, which is language independent). Until that is in place, do not claim lip sync.

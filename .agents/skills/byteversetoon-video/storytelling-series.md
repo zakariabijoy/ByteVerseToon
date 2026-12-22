@@ -14,7 +14,7 @@ Use the selected framework and exact pinned dependencies. ByteVerseToon wordmark
 
 ## Motion styles
 
-Camera journey leads in জীবনের অদ্ভুত গল্প. The other five styles are allowed when drawn in the series' painted look, and diagrams or 3D only when the story needs them. See [motion-styles.md](motion-styles.md).
+Camera journey leads in জীবনের অদ্ভুত গল্প. Layered depth can move the painted backgrounds. The other styles are allowed when drawn in the series' painted look; diagrams, 3D, X-ray scan and isometric city only when the story needs them. See [motion-styles.md](motion-styles.md).
 
 ## Cross-PC handoff
 

@@ -84,7 +84,7 @@
   ],
   "reviewRule": "Record evidence separately for every category. No automatic creative or listening approval from technical checks.",
   "listeningRule": "Listen through the complete final export when supported. Otherwise explicitly keep listening review pending for the user.",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-23",
   "characterInteractionRule": "Required for character scenes; mark not applicable for a phone/interface scene and review the animated mechanism instead.",
   "phoneInterfaceWorkflow": "phone-interface-workflow.md",
   "cleanupRule": "Always prepare a read-only file plan, show scope/counts/estimated savings and preserved items, ask the user, and wait for explicit approval of the current plan before any deletion. Publication or a general cleanup request does not bypass confirmation; expanded scope requires another approval.",
@@ -171,7 +171,7 @@
     "note": "Keep in sync with SHORTS in templates/tech-explainer/kit/lib.js and SAFE in templates/python/visual_qa.py"
   },
   "motionStyles": {
-    "agreedOn": "2026-12-22",
+    "agreedOn": "2026-12-23",
     "guide": "../.agents/skills/byteversetoon-video/motion-styles.md",
     "templates": "templates/motion-styles",
     "styles": {
@@ -180,11 +180,14 @@
       "3": "hand-drawn line art",
       "4": "3D exploded view",
       "5": "shape morphing",
-      "6": "camera journey"
+      "6": "camera journey",
+      "7": "X-ray scan",
+      "8": "layered depth",
+      "9": "isometric city"
     },
     "allowedInEverySeries": true,
     "lead": {
-      "techExplainer": "equal mix",
+      "techExplainer": "equal mix of 1 to 6",
       "systemDesign": 2,
       "premium": 4,
       "jibonerOdbhutGolpo": 6,
@@ -200,7 +203,17 @@
         "characters",
         "small story with a payoff"
       ]
-    }
+    },
+    "classyFinish": [
+      "one hero per scene",
+      "two main colours plus one highlight",
+      "glass cards and labels with thin bright edges",
+      "full but calm backgrounds",
+      "smooth movement that eases to a stop",
+      "few, large words on screen",
+      "one kind of transition per video, usually a camera push",
+      "no neon or glitch looks"
+    ]
   },
   "visualRules": {
     "minTextPx": {

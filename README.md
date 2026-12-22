@@ -46,7 +46,7 @@ visibility and branch protection settings have not been changed.
 | production/ | Curated guides, brand tokens and quality profile |
 | shared/preferences.json | Portable approved preferences |
 | templates/remotion-three/ | Pinned Remotion + Three.js + R3F starter and lockfile |
-| templates/motion-styles/ | One working page per motion style, with runner and sound script |
+| templates/motion-styles/ | Working pages for the nine motion styles, with runner and sound script |
 | templates/python/ | Standard-library export probe/full decode |
 | templates/ffmpeg/ | Non-overwriting frame/audio encoder |
 | scripts/ | Safe pull, runtime checks and additive migration |

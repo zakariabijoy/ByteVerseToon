@@ -1,18 +1,20 @@
-# Six motion styles and the series plan
+# Nine motion styles and the series plan
 
-Agreed with the user on 2026-12-22 and first used in full in the approved Bangla noise cancelling video. This file is the source of truth for which style leads where. Working examples: `templates/motion-styles/` (see its README for commands).
+Styles 1 to 6 were agreed with the user on 2026-12-22 and first used in full in the approved Bangla noise cancelling video. The user kept those six and added 7 to 9 on 2026-12-23. This file is the source of truth for which style leads where. Working examples: `templates/motion-styles/` (see its README for commands).
 
-## The plan: all six everywhere, one leads
+## The plan: all nine allowed, one leads
 
-Every series may use all six styles. Each has its own lead so the series do not start to look the same.
+Every series may use any of the nine styles. Each has its own lead so the series do not start to look the same.
 
-| Series | Lead | How to use the others |
-|---|---|---|
-| Tech Explainer | None: an equal mix of all six | Choose by scene; every style gets a real part |
-| System Design | 2 Flow diagram | The others support the diagram: a dive into one component, a quick list, a hook |
-| Premium series (in planning) | 4 3D exploded view | Keep realistic GPU renders short: about an hour for 5 seconds on the user's PC. Carry the rest with the other styles |
-| জীবনের অদ্ভুত গল্প | 6 Camera journey | Draw every style in the series' painted look. Diagrams and 3D only when the story needs them, so they do not break the emotion |
-| Shorts (every series) | 1 Kinetic text | One or two other styles per Short, not all six. Read "Shorts" below |
+| Series | Lead | From the new styles | How to use the others |
+|---|---|---|---|
+| Tech Explainer | None: an equal mix of 1 to 6 | 7 for gadgets, 8 for opening scenes | Choose by scene. Keep 3 to short bursts |
+| System Design | 2 Flow diagram, on glass cards | 9 for the shot of the whole system | The others support the diagram. Byte robot for short reactions. Keep 3 to short bursts |
+| Premium series (in planning) | 4 3D exploded view | 7 and 8 | Build in Three.js, not Blender. No mascot |
+| জীবনের অদ্ভুত গল্প | 6 Camera journey | 8 inside the painted backgrounds | Draw every style in the series' painted look. Diagrams, 3D, 7 and 9 only when the story needs them, so they do not break the emotion |
+| Shorts (every series) | 1 Kinetic text | 7 or 8 can be the second style | One or two other styles per Short, so three at most. Read "Shorts" below |
+
+The user chose the nine styles and the leads. The last two columns are recommendations the user has seen, so adjust them when a brief needs it. If a premium brief does ask for a realistic Blender GPU render, keep it short: about an hour for 5 seconds on the user's PC.
 
 The current brief can override the plan for one episode.
 
@@ -26,12 +28,30 @@ The current brief can override the plan for one episode.
 | 4 | 3D exploded view | `4-exploded-3d.html` | What is inside a device and what each part does |
 | 5 | Shape morphing | `5-shape-morph.html` | Quick lists, causes, tips: one shape becomes the next |
 | 6 | Camera journey | `6-camera-journey.html` | Travelling between scales or places, linking sections, story scenes |
+| 7 | X-ray scan | `7-8-9-classy-tech.html` | A light line sweeps across an object and the shell turns to glass, showing the parts in place |
+| 8 | Layered depth | `7-8-9-classy-tech.html` | Openings and places: sky, city, room, desk and foreground move at different speeds |
+| 9 | Isometric city | `7-8-9-classy-tech.html` | The whole system in one view: phone, servers and database as a small town |
+
+7 shows parts where they sit; 4 pulls them apart. They work well one after the other. `classy-system-design.html`, `classy-premium.html` and `classy-short.html` show the styles combined for one series each.
+
+## Classy finish (all series)
+
+Recommended with the 2026-12-23 samples. In জীবনের অদ্ভুত গল্প apply it inside the painted look.
+
+- One hero per scene.
+- Two main colours plus one highlight.
+- Glass cards and labels with thin bright edges.
+- Full but calm backgrounds.
+- Smooth movement that eases to a stop.
+- Few, large words on screen.
+- One kind of transition per video, usually a camera push.
+- No neon or glitch looks.
 
 ## Mixing them
 
 - Mark the style of every scene in the script and storyboard before animating (`motionStyle` in `shotFields`).
 - Pick the style that explains the line being spoken. Do not rotate styles for variety alone.
-- Change style at a section change, and link the two with a camera move, a morph or a whoosh.
+- Change style at a section change, and link the two with the video's one kind of transition (usually a camera push) and a whoosh.
 - Keep one palette, font, caption style and cast across all styles in a video.
 
 The approved noise cancelling main video (3:09) is the worked example: kinetic text hook, hand-drawn sound waves, 3D headphone opening into a flow diagram of the chip, camera journey through a Dhaka bus, flight through the invention's history, tips as morphing shapes, kinetic text ending.

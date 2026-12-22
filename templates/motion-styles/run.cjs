@@ -1,6 +1,7 @@
 // ByteVerseToon motion-styles runner (same plumbing as templates/visual-upgrades/run.cjs, plus Three.js pages).
 // node run.cjs <page.html> video <out.mp4>          silent render of the whole page (size and length from window.FILM)
 // node run.cjs <page.html> stills 1.5,4,9           JPEG stills into work/
+// Pages 7-8-9 and classy-* also take ?t0=8.5 (start time), so with BVT_SECONDS a long page can be rendered in parts.
 // Env: BVT_PLAYWRIGHT (playwright package folder), BVT_CHROME_CHANNEL (default chrome), BVT_CRF (16), BVT_PRESET (slow),
 //      BVT_SECONDS (cut length for a quick check), BVT_NODE_MODULES (folder holding three/; default: ./node_modules, then
 //      ../remotion-three/node_modules), BVT_SOFTWARE_GL=1 (render 3D on the CPU when the machine has no GPU).
@@ -28,9 +29,9 @@ const srv = http.createServer((q, r) => {
   fs.mkdirSync('work', { recursive: true });
   if (mode === 'stills') for (const t of arg.split(',')) fs.writeFileSync(`work/${path.basename(pageArg).replace(/[?=&]/g, '_')}-${t}.jpg`, await grab(+t, .92));
   if (mode === 'video') {
-    const fps = 30, dur = +(process.env.BVT_SECONDS || F.dur), N = Math.round(dur * fps);
+    const fps = 30, t0 = F.t0 || 0, dur = +(process.env.BVT_SECONDS || F.dur - t0), N = Math.round(dur * fps);
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', process.env.BVT_PRESET || 'slow', '-crf', process.env.BVT_CRF || '16', '-tune', 'animation', '-x264-params', 'aq-mode=3', '-g', '15', '-bf', '2', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', arg], { stdio: ['pipe', 'inherit', 'inherit'] });
-    for (let i = 0; i < N; i++) { const buf = await grab(i / fps, .98); if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r)); if (i % 90 === 0) process.stdout.write(`${i}/${N} `); }
+    for (let i = 0; i < N; i++) { const buf = await grab(t0 + i / fps, .98); if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r)); if (i % 90 === 0) process.stdout.write(`${i}/${N} `); }
     ff.stdin.end(); const code = await new Promise(r => ff.on('close', r)); if (code) throw new Error(`ffmpeg exited with ${code}`); console.log('\nvideo', arg);
   }
   await b.close(); srv.close();
